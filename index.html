@@ -2,711 +2,596 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ashish Vishwakarma</title>
-<meta name="description" content="Ashish Vishwakarma — Lead Infrastructure &amp; Forward Deployed Engineer, 9+ years in DevOps/DevSecOps across AWS, Azure &amp; GCP, pioneering AIDevOps &amp; LLMOps. AWS Certified Solutions Architect SAA-C03.">
-<meta name="keywords" content="Lead Infrastructure Engineer, Forward Deployed Engineer, AWS, Kubernetes, Terraform, EKS, DevSecOps, AIDevOps, LLMOps, K8sGPT, Claude MCP, CI/CD, Jenkins, GitOps, Gurugram, India">
-<meta name="author" content="Ashish Vishwakarma">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ashish Vishwakarma | Cloud &amp; Solution Architect</title>
+<meta name="description" content="Ashish Vishwakarma, Cloud and Solution Architect with 11+ years across AWS, Azure, GCP, Kubernetes, Terraform, FinOps and SRE. Based in Gurugram, open to senior architect roles.">
+<meta property="og:title" content="Ashish Vishwakarma | Cloud &amp; Solution Architect">
+<meta property="og:description" content="11+ years designing secure, resilient, cost-efficient cloud architectures on AWS, Azure and GCP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#0A0D12;
-  --bg2:#0D1219;
-  --surface:#11161F;
-  --surface2:#161D28;
-  --surface3:#1B2330;
-  --line:#232B37;
-  --line2:#313B49;
-  --primary:#3ECF8E;
-  --primary-dim:#2BA876;
-  --primary-glow:rgba(62,207,142,0.16);
-  --amber:#FFB454;
-  --amber-glow:rgba(255,180,84,0.14);
-  --blue:#5CC8FF;
-  --blue-glow:rgba(92,200,255,0.14);
-  --text:#E7ECF2;
-  --text2:#98A3B3;
-  --text3:#7C8794;
-  --mono:'JetBrains Mono',monospace;
-  --sans:'Inter',sans-serif;
-  --radius:12px;
-  --shadow:0 4px 24px rgba(0,0,0,0.35);
-  --shadow2:0 16px 56px rgba(0,0,0,0.5);
-}
-html{scroll-behavior:smooth;font-size:16px}
-body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;
-  background-image:
-    radial-gradient(circle at 15% 0%, rgba(62,207,142,0.05) 0%, transparent 45%),
-    radial-gradient(circle at 100% 30%, rgba(92,200,255,0.04) 0%, transparent 40%),
-    repeating-linear-gradient(0deg, rgba(255,255,255,0.012) 0px, rgba(255,255,255,0.012) 1px, transparent 1px, transparent 3px);
-  background-attachment:fixed;
-}
-@media (prefers-reduced-motion: reduce){*{animation-duration:0.001ms !important;animation-iteration-count:1 !important;transition-duration:0.001ms !important}}
+  :root {
+    --ink: #14233B;
+    --ink-soft: #46566E;
+    --paper: #F5F7FA;
+    --surface: #FFFFFF;
+    --line: #DCE4EC;
+    --teal: #127C86;
+    --teal-tint: #E3F2F3;
+    --amber: #B9720F;
+    --on-teal: #FFFFFF;
+    color-scheme: light;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #E7EDF5;
+      --ink-soft: #A3B1C4;
+      --paper: #0F1A2B;
+      --surface: #16243A;
+      --line: #263852;
+      --teal: #4FC3CD;
+      --teal-tint: #173640;
+      --amber: #F0B45A;
+      --on-teal: #0F1A2B;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #E7EDF5; --ink-soft: #A3B1C4; --paper: #0F1A2B; --surface: #16243A;
+    --line: #263852; --teal: #4FC3CD; --teal-tint: #173640; --amber: #F0B45A; --on-teal: #0F1A2B;
+    color-scheme: dark;
+  }
+  *, *::before, *::after { box-sizing: inherit; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 72px); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 17px/1.6 "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--teal); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
-::-webkit-scrollbar{width:5px}
-::-webkit-scrollbar-track{background:var(--bg2)}
-::-webkit-scrollbar-thumb{background:var(--primary-dim);border-radius:4px}
+  /* Header */
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--paper); }
+  header.top {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9;
+    background: color-mix(in srgb, var(--paper) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+  .brand { font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; }
+  nav a { color: var(--ink-soft); text-decoration: none; font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+  @media (max-width: 760px) { nav { display: none; } }
 
-/* ── NAV ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(10,13,18,0.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:border-color 0.3s}
-nav.scrolled{border-bottom-color:var(--line2)}
-.nav-inner{max-width:1160px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:58px}
-.nav-logo{font-family:var(--mono);font-weight:700;font-size:0.95rem;color:var(--text);letter-spacing:-0.3px;display:flex;align-items:center;gap:2px}
-.nav-logo .prompt{color:var(--primary)}
-.nav-logo .cursor{display:inline-block;width:7px;height:15px;background:var(--primary);margin-left:4px;animation:blink 1.1s steps(2) infinite}
-@keyframes blink{50%{opacity:0}}
-.nav-links{display:flex;gap:0.15rem;list-style:none}
-.nav-links a{color:var(--text2);text-decoration:none;font-family:var(--mono);font-size:0.76rem;font-weight:500;padding:6px 12px;border-radius:6px;transition:all 0.2s}
-.nav-links a::before{content:'./'}
-.nav-links a:hover,.nav-links a.active{background:var(--primary-glow);color:var(--primary)}
-.nav-cert{background:var(--surface2);border:1px solid var(--primary-dim);color:var(--primary);font-size:0.7rem;font-weight:700;padding:5px 12px;border-radius:20px;font-family:var(--mono);white-space:nowrap}
-.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
-.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:all 0.3s}
-.mobile-menu{display:none;position:fixed;top:58px;left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);padding:1rem;z-index:999;flex-direction:column;gap:4px;box-shadow:var(--shadow2)}
-.mobile-menu a{color:var(--text2);text-decoration:none;font-family:var(--mono);font-size:0.85rem;font-weight:600;padding:10px 16px;border-radius:8px;display:block}
-.mobile-menu a:hover{background:var(--primary-glow);color:var(--primary)}
-.mobile-menu.open{display:flex}
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 18px; border-radius: 6px; font-weight: 600; font-size: 15px;
+    text-decoration: none; border: 1.5px solid var(--teal); transition: background .15s, color .15s;
+  }
+  .btn-solid { background: var(--teal); color: var(--on-teal); }
+  .btn-solid:hover { filter: brightness(1.08); }
+  .btn-ghost { color: var(--teal); background: transparent; }
+  .btn-ghost:hover { background: var(--teal-tint); }
+  .btn svg { width: 18px; height: 18px; }
 
-/* ── HERO ── */
-.hero{padding:6.5rem 0 4rem;position:relative}
-.hero-inner{max-width:1160px;margin:0 auto;padding:0 1.5rem;width:100%;display:grid;grid-template-columns:1.15fr 0.85fr;gap:3rem;align-items:center;position:relative;z-index:1}
-.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--surface2);border:1px solid var(--line2);color:var(--primary);font-size:0.72rem;font-weight:600;padding:6px 14px;border-radius:20px;margin-bottom:1.5rem;font-family:var(--mono);letter-spacing:0.3px}
-.hero-tag::before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:var(--primary);box-shadow:0 0 8px var(--primary);animation:blink 1.6s infinite}
-.hero-name{font-family:var(--mono);font-size:clamp(2rem,4.4vw,3.4rem);font-weight:800;line-height:1.1;letter-spacing:-1.5px;margin-bottom:0.85rem;color:var(--text)}
-.hero-name span{color:var(--primary)}
-.hero-role{font-size:1rem;color:var(--text2);margin-bottom:1.25rem;font-weight:500;font-family:var(--mono)}
-.hero-meta{font-size:0.82rem;color:var(--text3);margin-bottom:1.5rem;display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;font-family:var(--mono)}
-.hero-meta span{display:flex;align-items:center;gap:5px}
-.hero-desc{font-size:0.9rem;color:var(--text2);max-width:540px;margin-bottom:1.5rem;line-height:1.7}
-.hero-pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:1.75rem}
-.pill{background:var(--surface2);border:1px solid var(--line);color:var(--text2);font-size:0.7rem;font-weight:500;padding:4px 12px;border-radius:6px;font-family:var(--mono);transition:all 0.2s}
-.pill::before{content:'#'; color:var(--primary-dim); margin-right:2px}
-.pill:hover{border-color:var(--primary-dim);color:var(--primary);background:var(--primary-glow)}
-.hero-actions{display:flex;gap:0.85rem;flex-wrap:wrap;margin-bottom:2rem}
-.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--primary);color:#06110C;font-weight:700;font-size:0.85rem;font-family:var(--mono);padding:12px 24px;border-radius:8px;text-decoration:none;transition:all 0.2s;box-shadow:0 0 0 1px var(--primary-dim)}
-.btn-primary:hover{background:#54E0A2;box-shadow:0 0 24px var(--primary-glow),0 0 0 1px var(--primary)}
-.btn-secondary{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--line2);color:var(--text2);font-weight:600;font-size:0.85rem;font-family:var(--mono);padding:11px 22px;border-radius:8px;text-decoration:none;transition:all 0.2s}
-.btn-secondary:hover{border-color:var(--blue);color:var(--blue)}
-.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.hstat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:0.9rem 1.1rem;text-align:center}
-.hstat-num{font-size:1.5rem;font-weight:800;color:var(--primary);line-height:1;font-family:var(--mono)}
-.hstat-label{font-size:0.66rem;color:var(--text3);margin-top:4px;font-weight:500;letter-spacing:0.3px;font-family:var(--mono)}
+  /* Hero */
+  .hero { padding: 64px 0 48px; }
+  .hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px; align-items: start; }
+  @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 36px; } }
+  .hero h1 {
+    font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600;
+    font-size: clamp(40px, 6vw, 64px); line-height: 1.05; letter-spacing: -0.01em; margin: 0 0 12px;
+  }
+  .hero .role { font-size: clamp(19px, 2.2vw, 23px); font-weight: 500; color: var(--teal); margin: 0 0 20px; }
+  .hero .pitch { font-size: 18px; color: var(--ink-soft); max-width: 58ch; margin: 0 0 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
-/* TERMINAL WINDOW / PHOTO */
-.term-wrap{display:flex;flex-direction:column;gap:1rem}
-.terminal{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
-.term-bar{background:var(--surface2);padding:8px 12px;display:flex;align-items:center;gap:6px;border-bottom:1px solid var(--line)}
-.term-dot{width:9px;height:9px;border-radius:50%}
-.term-bar .t1{background:#FF5F57}.term-bar .t2{background:#FEBC2E}.term-bar .t3{background:#28C840}
-.term-title{margin-left:auto;font-family:var(--mono);font-size:0.65rem;color:var(--text3)}
-.term-body{padding:14px 16px;font-family:var(--mono);font-size:0.76rem;line-height:1.9}
-.term-body .p{color:var(--primary)}
-.term-body .c{color:var(--text2)}
-.term-body .o{color:var(--text)}
-.term-cursor{display:inline-block;width:6px;height:12px;background:var(--primary);animation:blink 1s steps(2) infinite;vertical-align:middle;margin-left:2px}
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+  }
+  .profile-photo { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; background: #c9bfd8; }
+  .facts { margin: 0; padding: 18px 22px 20px; display: grid; grid-template-columns: auto 1fr; gap: 9px 18px; font-size: 15px; }
+  .facts dt { color: var(--ink-soft); }
+  .facts dd { margin: 0; font-weight: 600; }
+  .status { display: inline-flex; align-items: center; gap: 8px; }
+  .status::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #23A55A; box-shadow: 0 0 0 3px color-mix(in srgb, #23A55A 25%, transparent); }
 
-.hero-photo-wrap{position:relative;flex-shrink:0;align-self:center}
-.hero-photo{width:168px;height:168px;border-radius:16px;object-fit:cover;object-position:center 30%;display:block;border:1px solid var(--line2);box-shadow:0 0 0 6px var(--surface),0 0 40px rgba(62,207,142,0.15)}
-.photo-badge{position:absolute;bottom:-10px;left:50%;transform:translateX(-50%);background:var(--primary);color:#06110C;font-size:0.62rem;font-weight:700;padding:4px 12px;border-radius:20px;white-space:nowrap;font-family:var(--mono);box-shadow:0 4px 14px rgba(62,207,142,0.4)}
+  /* Outcomes */
+  .outcomes { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
+  .outcomes ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); }
+  .outcomes li { padding: 26px 18px; border-left: 1px solid var(--line); }
+  .outcomes li:first-child { border-left: 0; padding-left: 0; }
+  .outcomes strong { display: block; font-family: "IBM Plex Serif", Georgia, serif; font-size: 34px; line-height: 1.1; font-weight: 600; }
+  .outcomes span { font-size: 14px; color: var(--ink-soft); line-height: 1.4; display: block; margin-top: 6px; }
+  @media (max-width: 900px) {
+    .outcomes ul { grid-template-columns: repeat(3, 1fr); }
+    .outcomes li:nth-child(4) { border-left: 0; padding-left: 0; }
+    .outcomes li:nth-child(n+4) { border-top: 1px solid var(--line); }
+  }
+  @media (max-width: 540px) {
+    .outcomes ul { grid-template-columns: repeat(2, 1fr); }
+    .outcomes li { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
+    .outcomes li:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--line); }
+    .outcomes li:nth-child(-n+2) { border-top: 0; }
+  }
 
-/* CTC BANNER */
-.ctc-strip{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.1rem 0}
-.ctc-inner{max-width:1160px;margin:0 auto;padding:0 1.5rem;display:flex;justify-content:center;align-items:center;gap:3rem;flex-wrap:wrap}
-.ctc-item{display:flex;align-items:center;gap:12px}
-.ctc-icon{width:34px;height:34px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:15px}
-.ctc-label{font-size:0.66rem;color:var(--text3);font-weight:600;letter-spacing:0.5px;text-transform:uppercase;font-family:var(--mono)}
-.ctc-val{font-size:1.15rem;font-weight:800;color:var(--primary);font-family:var(--mono)}
-.ctc-divider{width:1px;height:36px;background:var(--line2)}
+  /* Sections */
+  section.block { padding: 72px 0 8px; }
+  h2 {
+    font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600;
+    font-size: clamp(28px, 3.4vw, 36px); line-height: 1.2; margin: 0 0 10px;
+  }
+  .lede { color: var(--ink-soft); max-width: 64ch; margin: 0 0 36px; }
+  h3 { font-size: 20px; line-height: 1.35; margin: 0; font-weight: 600; }
 
-/* ── SECTIONS ── */
-section{padding:4.5rem 0}
-.container{max-width:1160px;margin:0 auto;padding:0 1.5rem}
-.sec-label{font-family:var(--mono);font-size:0.75rem;color:var(--primary);letter-spacing:0.5px;margin-bottom:0.6rem;font-weight:500}
-.sec-label::before{content:'// '}
-.sec-title{font-family:var(--mono);font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:700;letter-spacing:-0.5px;line-height:1.15;margin-bottom:2.25rem;color:var(--text)}
-.sec-title span{color:var(--primary)}
-.alt-bg{background:var(--bg2)}
+  /* Fit for role */
+  .fit { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  @media (max-width: 860px) { .fit { grid-template-columns: 1fr; gap: 24px; } }
+  .fit > div { border-top: 3px solid var(--teal); padding-top: 16px; }
+  .fit p { margin: 8px 0 0; color: var(--ink-soft); }
 
-/* SUMMARY */
-.summary-box{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--primary);border-radius:var(--radius);padding:1.6rem 1.85rem;font-size:0.9rem;color:var(--text2);line-height:1.8;margin-bottom:0.5rem}
+  /* Experience timeline: genuinely sequential */
+  .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .job { position: relative; padding-left: 40px; padding-bottom: 44px; }
+  .job:last-child { padding-bottom: 0; }
+  .job::before {
+    content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 16px; border-radius: 50%;
+    background: var(--paper); border: 3px solid var(--teal);
+  }
+  .job.current::before { background: var(--teal); }
+  .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; }
+  .job .org { color: var(--ink-soft); margin: 2px 0 14px; }
+  .when { font-size: 15px; color: var(--ink-soft); white-space: nowrap; }
+  .job ul { margin: 0; padding-left: 20px; max-width: 78ch; }
+  .job li { margin-bottom: 7px; }
+  .job li::marker { color: var(--teal); }
+  .num { color: var(--amber); font-weight: 600; }
+  details.more { margin-top: 10px; max-width: 78ch; }
+  details.more summary { cursor: pointer; color: var(--teal); font-weight: 600; font-size: 15px; padding: 4px 0; }
+  details.more ul { margin-top: 10px; }
 
-/* TARGET ROLES */
-.target-roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.5rem}
-.trole{background:var(--surface2);border:1px solid var(--line);color:var(--text);font-size:0.74rem;font-weight:600;font-family:var(--mono);padding:6px 14px;border-radius:6px}
+  /* Case studies */
+  .cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  @media (max-width: 860px) { .cases { grid-template-columns: 1fr; } }
+  .case { padding: 26px 26px 22px; }
+  .case .tag { font-size: 14px; color: var(--teal); font-weight: 600; margin-bottom: 8px; display: block; }
+  .case dl { margin: 16px 0 0; display: grid; grid-template-columns: 96px 1fr; gap: 10px 14px; font-size: 15.5px; }
+  .case dt { color: var(--ink-soft); font-weight: 500; }
+  .case dd { margin: 0; }
+  .case.wide { grid-column: 1 / -1; }
 
-/* ── EXPERIENCE ── */
-.exp-list{display:flex;flex-direction:column;gap:1.5rem}
-.exp-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.85rem;position:relative;overflow:hidden;transition:box-shadow 0.2s,border-color 0.2s}
-.exp-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--primary)}
-.exp-card:hover{box-shadow:var(--shadow);border-color:var(--line2)}
-.exp-card:nth-child(2)::before{background:var(--blue)}
-.exp-card:nth-child(3)::before{background:var(--amber)}
-.exp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;margin-bottom:0.5rem}
-.exp-role{font-family:var(--mono);font-size:1rem;font-weight:700;color:var(--text)}
-.exp-company{font-size:0.85rem;font-weight:600;color:var(--primary);margin-top:3px}
-.exp-period{font-family:var(--mono);font-size:0.7rem;color:var(--text3);background:var(--surface2);border:1px solid var(--line);padding:4px 12px;border-radius:20px;white-space:nowrap;flex-shrink:0}
-.exp-desc{font-size:0.87rem;color:var(--text2);margin-bottom:1.25rem;line-height:1.65}
-.metrics-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:1.25rem}
-.mchip{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-align:center}
-.mnum{font-family:var(--mono);font-size:1.15rem;font-weight:700;color:var(--primary);line-height:1}
-.mnum.blue{color:var(--blue)}
-.mlbl{font-size:0.66rem;color:var(--text3);margin-top:3px;font-weight:500;font-family:var(--mono)}
-.exp-bullets{list-style:none;display:flex;flex-direction:column;gap:6px}
-.exp-bullets li{font-size:0.83rem;color:var(--text2);display:flex;gap:10px;align-items:flex-start;line-height:1.55}
-.exp-bullets li::before{content:'❯';color:var(--primary);flex-shrink:0;font-size:0.78rem;margin-top:2px;font-family:var(--mono)}
+  /* Diagram */
+  .diagram-wrap { overflow-x: auto; margin-top: 20px; border-top: 1px solid var(--line); padding-top: 18px; }
+  .diagram-wrap svg { min-width: 640px; width: 100%; height: auto; }
+  .d-box { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+  .d-region { fill: var(--teal-tint); stroke: var(--teal); stroke-width: 1.5; }
+  .d-standby { fill: transparent; stroke: var(--ink-soft); stroke-width: 1.5; stroke-dasharray: 6 5; }
+  .d-text { fill: var(--ink); font: 500 13px "IBM Plex Sans", system-ui, sans-serif; }
+  .d-sub { fill: var(--ink-soft); font: 400 12px "IBM Plex Sans", system-ui, sans-serif; }
+  .d-line { stroke: var(--ink-soft); stroke-width: 1.5; fill: none; }
+  .d-repl { stroke: var(--amber); stroke-width: 2; fill: none; stroke-dasharray: 5 4; }
+  .d-amber { fill: var(--amber); font: 600 12px "IBM Plex Sans", system-ui, sans-serif; }
 
-/* ── SKILLS ── */
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem}
-.skill-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:all 0.2s}
-.skill-card:hover{border-color:var(--primary-dim);box-shadow:0 0 0 1px var(--primary-dim),var(--shadow)}
-.skill-icon{font-size:1.3rem;margin-bottom:0.7rem}
-.skill-title{font-family:var(--mono);font-weight:700;font-size:0.82rem;margin-bottom:0.75rem;color:var(--text)}
-.stags{display:flex;flex-wrap:wrap;gap:5px}
-.stag{background:var(--surface2);color:var(--text2);font-size:0.66rem;font-weight:500;padding:3px 9px;border-radius:5px;font-family:var(--mono);border:1px solid var(--line)}
-.stag::before{content:'--'; color:var(--text3)}
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; }
+  @media (max-width: 760px) { .skills { grid-template-columns: 1fr; } }
+  .skill-row { display: grid; grid-template-columns: 170px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  @media (max-width: 480px) { .skill-row { grid-template-columns: 1fr; gap: 4px; } }
+  .skill-row h3 { font-size: 15.5px; }
+  .skill-row p { margin: 0; color: var(--ink-soft); font-size: 15.5px; }
 
-/* PROFICIENCY */
-.prof-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:2rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.85rem}
-.sbar-wrap{margin-bottom:12px}
-.sbar-top{display:flex;justify-content:space-between;font-size:0.79rem;margin-bottom:6px}
-.sbar-name{font-weight:600;color:var(--text);font-family:var(--mono)}
-.sbar-level{font-weight:600;color:var(--primary);font-family:var(--mono);font-size:0.7rem}
-.sbar{height:4px;background:var(--surface2);border-radius:3px;overflow:hidden}
-.sbar-fill{height:100%;border-radius:3px;background:linear-gradient(to right,var(--primary-dim),var(--primary));animation:fillBar 1.2s ease-out forwards;transform-origin:left}
-@keyframes fillBar{from{width:0%}to{width:var(--w)}}
+  /* AI */
+  .ai { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 48px; }
+  @media (max-width: 760px) { .ai { grid-template-columns: 1fr; } }
+  .ai p { color: var(--ink-soft); margin: 6px 0 0; }
 
-/* ── AIDEVOPS ── */
-.ai-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.1rem}
-.ai-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:all 0.2s}
-.ai-card:hover{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue),var(--shadow)}
-.ai-top{display:flex;align-items:center;gap:12px;margin-bottom:0.75rem}
-.ai-icon-wrap{width:38px;height:38px;border-radius:8px;background:var(--blue-glow);border:1px solid var(--blue);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
-.ai-title{font-family:var(--mono);font-weight:700;font-size:0.85rem;color:var(--text)}
-.ai-desc{font-size:0.82rem;color:var(--text2);line-height:1.6}
+  /* Credentials */
+  .creds { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  @media (max-width: 760px) { .creds { grid-template-columns: 1fr; } }
+  .cred { padding: 22px 24px; display: flex; gap: 18px; align-items: flex-start; }
+  .cred svg { flex: none; width: 40px; height: 40px; color: var(--teal); }
+  .cred p { margin: 4px 0 0; color: var(--ink-soft); font-size: 15.5px; }
 
-/* ── PROJECTS ── */
-.proj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem}
-.proj-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;overflow:hidden;transition:all 0.2s}
-.proj-card::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--primary-dim)}
-.proj-card:hover{box-shadow:var(--shadow);border-color:var(--line2);transform:translateY(-2px)}
-.proj-icon-wrap{width:38px;height:38px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;font-size:17px}
-.proj-title{font-family:var(--mono);font-weight:700;font-size:0.85rem;margin-bottom:0.5rem;line-height:1.35;color:var(--text)}
-.proj-desc{font-size:0.79rem;color:var(--text2);line-height:1.55;margin-bottom:1rem}
-.ptags{display:flex;flex-wrap:wrap;gap:5px}
-.ptag{font-size:0.65rem;font-weight:500;padding:2px 8px;border-radius:4px;font-family:var(--mono);background:var(--blue-glow);border:1px solid rgba(92,200,255,0.3);color:var(--blue)}
+  /* Contact */
+  .contact { margin: 88px 0 0; background: var(--ink); color: var(--paper); padding: 64px 0; }
+  .contact h2 { color: var(--paper); }
+  .contact p { color: color-mix(in srgb, var(--paper) 78%, var(--ink)); max-width: 60ch; }
+  .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
+  @media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .contact li a {
+    display: flex; align-items: center; gap: 12px; color: var(--paper); text-decoration: none;
+    padding: 12px 16px; border: 1px solid color-mix(in srgb, var(--paper) 25%, transparent); border-radius: 8px;
+    word-break: break-all;
+  }
+  .contact li a:hover { border-color: var(--paper); }
+  .contact li svg { flex: none; width: 20px; height: 20px; }
+  .contact a:focus-visible { outline-color: var(--paper); }
+  footer { background: var(--ink); color: color-mix(in srgb, var(--paper) 60%, var(--ink)); font-size: 14px; padding: 0 0 32px; }
 
-/* ── CERT & EDU ── */
-.cert-edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-.cert-card{background:var(--surface);border:1px solid var(--amber);border-left:3px solid var(--amber);border-radius:var(--radius);padding:1.85rem;display:flex;align-items:center;gap:1.4rem}
-.cert-badge{width:62px;height:62px;border-radius:14px;background:linear-gradient(135deg,#FF9900,#FF6B35);display:flex;align-items:center;justify-content:center;font-size:1.6rem;flex-shrink:0;box-shadow:0 8px 24px rgba(255,153,0,0.25)}
-.cert-title{font-family:var(--mono);font-weight:700;font-size:0.94rem;margin-bottom:4px;color:var(--text)}
-.cert-sub{font-size:0.82rem;color:var(--text2);margin-bottom:2px}
-.cert-id{font-size:0.71rem;color:var(--text3);font-family:var(--mono);margin-bottom:8px}
-.cert-badge-tag{display:inline-block;background:var(--primary-glow);color:var(--primary);font-size:0.68rem;font-weight:700;padding:3px 10px;border-radius:20px;font-family:var(--mono)}
-.edu-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.85rem}
-.edu-title{font-family:var(--mono);font-weight:700;font-size:0.94rem;margin-bottom:6px;color:var(--text)}
-.edu-uni{color:var(--blue);font-size:0.85rem;font-weight:600;margin-bottom:5px}
-.edu-meta{font-size:0.8rem;color:var(--text3);margin-bottom:0.75rem}
-.edu-score{display:inline-block;background:var(--blue-glow);border:1px solid rgba(92,200,255,0.3);color:var(--blue);font-size:0.72rem;font-weight:700;padding:4px 12px;border-radius:6px;font-family:var(--mono)}
+  /* Single orchestrated load moment */
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-copy > * { animation: rise .6s cubic-bezier(.2,.7,.2,1) both; }
+    .hero-copy > *:nth-child(2) { animation-delay: .08s; }
+    .hero-copy > *:nth-child(3) { animation-delay: .16s; }
+    .hero-copy > *:nth-child(4) { animation-delay: .24s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  }
 
-/* ── CONTACT ── */
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;max-width:960px;margin-bottom:2rem}
-.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.15rem;display:flex;align-items:center;gap:12px;transition:all 0.2s}
-.contact-card:hover{border-color:var(--primary-dim);box-shadow:var(--shadow)}
-.contact-icon{width:36px;height:36px;border-radius:8px;background:var(--surface2);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0}
-.contact-lbl{font-size:0.65rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.5px;font-weight:600;font-family:var(--mono)}
-.contact-val{font-size:0.8rem;color:var(--text);font-weight:600;overflow-wrap:anywhere;word-break:normal}
-.open-to{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.2rem 1.4rem;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.ot-lbl{font-size:0.8rem;color:var(--primary);font-weight:700;flex-shrink:0;font-family:var(--mono)}
-.ot-tag{background:var(--surface2);border:1px solid var(--line2);color:var(--text);font-size:0.7rem;font-weight:600;padding:4px 12px;border-radius:6px;font-family:var(--mono)}
-
-/* ── FOOTER ── */
-footer{background:var(--bg2);color:var(--text3);text-align:center;padding:1.6rem;font-size:0.76rem;font-family:var(--mono);border-top:1px solid var(--line)}
-footer .fp{color:var(--primary)}
-footer strong{color:var(--text)}
-
-/* ── ANIMATIONS ── */
-.fade-up{opacity:0;transform:translateY(20px);transition:opacity 0.5s ease,transform 0.5s ease}
-.fade-up.visible{opacity:1;transform:translateY(0)}
-
-.divider{height:1px;background:var(--line)}
-
-/* ── RESPONSIVE ── */
-@media(max-width:900px){
-  .cert-edu-grid{grid-template-columns:1fr}
-  .hero-inner{grid-template-columns:1fr;gap:2.25rem;text-align:left}
-  .hero-photo-wrap{order:-1}
-  .hero-stats{grid-template-columns:repeat(4,1fr)}
-}
-@media(max-width:700px){
-  .nav-links,.nav-cert{display:none}
-  .hamburger{display:flex}
-  .hero-stats{grid-template-columns:repeat(2,1fr)}
-  .hero-name{font-size:2rem}
-  .ctc-inner{gap:1.5rem}
-  .ctc-divider{display:none}
-  .metrics-row{grid-template-columns:repeat(2,1fr)}
-  section{padding:3.25rem 0}
-  .sec-title{margin-bottom:1.6rem}
-  .exp-card{padding:1.4rem}
-  .prof-grid{grid-template-columns:1fr;padding:1.2rem}
-  .cert-card{flex-direction:column;text-align:center}
-}
-@media(max-width:400px){
-  .hero-stats{grid-template-columns:repeat(2,1fr)}
-  .ctc-inner{flex-direction:column;gap:1rem}
-  .hero-actions{flex-direction:column;align-items:stretch}
-  .btn-primary,.btn-secondary{justify-content:center}
-}
+  @media print {
+    header.top, .cta-row, details.more summary { display: none; }
+    details.more ul { display: block; }
+    .contact, footer { background: none; color: #000; }
+    .contact h2, .contact li a { color: #000; }
+  }
 </style>
 </head>
 <body>
 
-<!-- NAV -->
-<nav id="navbar">
-  <div class="nav-inner">
-    <div class="nav-logo"><span class="prompt">~/</span>ashish<span class="cursor"></span></div>
-    <ul class="nav-links">
-      <li><a href="#about" class="active">about</a></li>
-      <li><a href="#experience">experience</a></li>
-      <li><a href="#skills">skills</a></li>
-      <li><a href="#projects">projects</a></li>
-      <li><a href="#aidevops">aidevops</a></li>
-      <li><a href="#contact">contact</a></li>
-    </ul>
-    <div class="nav-cert">AWS SAA-C03 ✓</div>
-    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
-      <span></span><span></span><span></span>
-    </div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Ashish Vishwakarma</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Architecture work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-solid" href="Ashish_Vishwakarma_Cloud_Solution_Architect.pdf" download>Download CV</a>
   </div>
-</nav>
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#about" onclick="closeMenu()">./about</a>
-  <a href="#experience" onclick="closeMenu()">./experience</a>
-  <a href="#skills" onclick="closeMenu()">./skills</a>
-  <a href="#projects" onclick="closeMenu()">./projects</a>
-  <a href="#aidevops" onclick="closeMenu()">./aidevops</a>
-  <a href="#contact" onclick="closeMenu()">./contact</a>
-</div>
+</header>
 
-<!-- HERO -->
-<section class="hero" id="about">
-  <div class="hero-inner">
-    <div>
-      <div class="hero-tag">STATUS: OPEN_TO_WORK</div>
-      <h1 class="hero-name">Ashish<br><span>Vishwakarma</span></h1>
-      <p class="hero-role">lead_infrastructure · forward_deployed_&amp;_ai_devops_engineer</p>
-      <div class="hero-meta">
-        <span>📍 Gurugram, Haryana</span>
-        <span>📞 +91-9450321712</span>
-        <span>🏆 9+ yrs experience</span>
-      </div>
-      <p class="hero-desc">Results-driven Cloud Operations &amp; DevOps leader with 9+ years across AWS, Azure &amp; GCP — spanning DevOps, DevSecOps, Site Reliability, and customer-facing Forward Deployed delivery. Pioneering AIDevOps &amp; LLMOps, integrating K8sGPT, Claude MCP Server, and AI-driven automation into the DevOps lifecycle.</p>
-      <div class="hero-pills">
-        <span class="pill">multi-cloud</span>
-        <span class="pill">kubernetes</span>
-        <span class="pill">ci-cd</span>
-        <span class="pill">terraform</span>
-        <span class="pill">devsecops</span>
-        <span class="pill">llmops</span>
-        <span class="pill">aidevops</span>
-        <span class="pill">k8sgpt</span>
-        <span class="pill">openshift</span>
-      </div>
-      <div class="hero-actions">
-        <a href="mailto:ashish.mnnit777@gmail.com" class="btn-primary">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7l-8 5-8-5"/><rect x="2" y="5" width="20" height="14" rx="2"/></svg>
-          hire_me()
-        </a>
-        <a href="https://linkedin.com/in/ashish12041993" target="_blank" class="btn-secondary">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          linkedin
-        </a>
-      </div>
-      <div class="hero-stats">
-        <div class="hstat"><div class="hstat-num">9+</div><div class="hstat-label">years_in_it</div></div>
-        <div class="hstat"><div class="hstat-num">60%</div><div class="hstat-label">faster_deploy</div></div>
-        <div class="hstat"><div class="hstat-num">35%</div><div class="hstat-label">cost_cut</div></div>
-        <div class="hstat"><div class="hstat-num">45%</div><div class="hstat-label">better_mttd</div></div>
-      </div>
-    </div>
-    <div class="term-wrap">
-      <div class="hero-photo-wrap">
-        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wgARCAFQAVADASIAAhEBAxEB/8QAHAAAAgIDAQEAAAAAAAAAAAAAAAECAwQFBgcI/8QAGgEBAQEBAQEBAAAAAAAAAAAAAAECAwQFBv/aAAwDAQACEAMQAAAB6lp+roAAMAHQNwhFSFKEwBjpEgQ0AMRIIgwAATEmAgENAmgTRACBjExibBNgiQJjE2yLbpKZESaIkmRUkRbKQ0IGJNQA6iNAmgTCsUoBgNMBsTaG0wbYMxzJPOuVxPV9T5NiZz6jmeSY8e8dB8x5Fv0qvLfTelsU1bAlGkACYIaBSREaBNEGgYENpjBibKBsJxlGH4J1fmvCbVaaPPO4u1M12NePCy6vGsi/peTVfT9vivtvo3Wpx2iSiIaAYRGhACHESZASQpKQMYNMGMfMdT5Dmee4m7yvK1239L6j530fP5+sX8+niu/9NjpwXE+4YONfMes998m9vh0X0J86exe7y+lRlH0aUZBFSRFjEmRFSVJMIAwACSY2OCUZBJSH4T7v4FznN+i+c+zfO9PT7TA2fy/pZmRVkd+ShctZxsLa4uNajQdDg538+9BbD7HyfdIyj7sqMoggBMIjBRYRUoiGAMFJSG1KBkhSCpeL+0eZc5wXtPnfdfG+hr6d5rGtj0vkO+t9XxMLVcumFyFN/fi9xdsOeue0/V6j1+b0qMo/T8yUkQUkJphFhFNCQEWA2A5RY2pDcWSaZLnOj57xevie+0XWfJ9PnVPpy1eAv7uu6zNfsjneF1no1vTPA53ZPN5/nup1J04H6H5MVKNiTQAxRkiKaEhkWmDTJNMGwJRkElIeJl4vi9XLdfy2/wDk+zf24mXqLQ7PS56bizm8jWbug4XoJrd4pj3Gqxos3JKP6H5KiwimCAEmhCBACFIGmScZDExtSBpkoSOW+SvnhfE+h1GTpsjj2t0mJZ3zWs2O9zzdRj5x1VcsPhdfuND1vt8t0XH7HhIuIJoE0EZRFFoE403Fw3Fkmgk0EnGQ2gk4s13NdvwHzvTvNnymX8z27WvX7vVxVdHtcfOlqOM2WBr6Gdn12n2/2vnRTj6OaQAhDSAQCjKIk0AMGmNpkhMbTGJE3BlnLdlHzb8pvljfK91m753G1juLOGjNdVoMO25yN5o+y6Z38XD7HjEIIuA0IBACQ0IQIGpA0DlCQ2gkIJCYPL3OYbVWcufn3Ge6ed/N+j5+ul1/n9GreeVgvNyoxt/Sbx1mJ1Wl+58zXRnXrQhA0iUWhAhJqhBDExiBtBJoG8ve5mi6DZzxiotqzJyhZBXa5fNcb03g/k/V09Oyj4vXg35ErMPL1nV+3zdjj5eL9b5CwNjZpyev7ynWuHXTanesAStE0JONMThiYCYSt6GTTdDslzy5VvGSSS2gJC3HyQKtBLsqtfsGuf1XoPO/L+hpY5sfF69B6JTb9f5ulz40evz9I8LNuByRW7EYui6euuDXZ8d03Wg3QCG4se4o6/GY2WvlilyFQ2QYEhtI03C6rJzAx52sxI5jl4qzpsXx+zZa8zPb465WpITYAFjFOWEbES5/oaK8+WZhd+jEh30dPJtsmFnDErKpwQuqATojNANIACUko0xiATnJWSjaJggKQCDEsxShQnBNHyvoHDdd4wLprK7jQ9Fxw5xniDhMsgyEpKgAcWgaYgAaYgSO2ucRhZChACZSTQxClkCSUJQI8102u1eLQu3Tuc2q/wA/NyhMhbXIc67IiKVJMBMEAAACElCUSdlVkFdtQhrRoATQIFQkN1yQourl4nE6Dn++/Qr6MnhiDIlkLKyUowLJU3ARRMQDTEAgmhxaoux8iHVOEAnogATQkRFF1Q7KLrRQtjX8Z3/C9Nd7k42RzzAaJELSuqZVF+DlErYSiZCQ5RY0CIFQhCyKLolGUIi4mjQDi0KEoEa5VSwysHOqScYXLdRqtv/EADAQAAEEAAMGBwEAAQUBAAAAAAIAAQMEBRESBhATITFAFCAiIzAyQUIVJCUzQ1Bw/9oACAEBAAEFAv8A4nksv/GnxShXc9o8PFi2qjzj2npko8cwyQmdiH/wZp4a8drauESnxa5cZ2c258R+SdtKZxdRXJITw/at84pYp4u+tTjWrX8SnxG3w4xaScGLVqfIdKIU7CyzZclg+MS4dahmisQd4+TDjmNxTxjJpbikmM1pPLM0E+SOYiTMTLONatCLps1ixVrneY9c8Nhsw+40J5tQIhrYTIUkWzZEEmz3Idmic4Nm4BRYFW03tnCjU8MkSDoPNYJc8bg/d7RTa8a9OqpBxZqlEOHBXjBCKYGWhlpTi2UgM7YhhoTjfws6xtnnslM2ju8Yf/eTIlgcHsxNkwIH8jolJk7Xawy1bUWizs3IUeN93jOY4t0PB4HjqD1AXTCmZZLJZMjYVJoRNyx2twL2ARasd7vaSLh4zQq+LxEco45sZAJB2jcVX2iElXxEZk0jKWy0Y28e4KPH7UxA2JTNBbsxrH4WPCtlBc8T7va2s62dDVcsgUjR1q0YWgwcxerTaWsWg6+oosQdxGdojKrdrQNHjccq4kdkMRBzwbZSLLvMTDx9DZ0HCSQPbsxXbB2cKImp4aNaAackZUeUWJQ8QQoZS2MGjsWZqDTVqlQozsxf6bDhGphP890cT+NrMw4sLax8KLrwYoawMijbXA6sc1GwkuCmgFFE2U7PpqRt4JundEPuxC/+VgyyFac04qYs5K48rA+mPVEQOxDkjVkvTXyGp+d1K+gz9u1CXIHWrlJIisQQDVxaCSW1iQBFDicVpojIH4mbSHysn6a+ZB3Z82ss7zQTIJU83IpwZrAhafwGQBU4jx1nhYZZGQS5jJJymLU9T/i7t2zG4BxlH1jfNSM/BntBXQXtQtZsEnmsunlu6a812SaNvbldSKKIYo+8xANVOI+bPkhP242F0Ueh2vxxD/lYHTFxXzFo2k9lyZQjxrne5MQzAVa0MyabkBFqDIxKlVNeBrAsgjCWT1NJyI1h9d44O+xli8axZNq5NO4SBZ5DaZ0VplJabKSd3kYuVCFprXfVw1y4xR40UkWk26k2bM8kS8QuOS9yVCDChHnhYc++qR6YG6YphvBKSunYhfq+Qr8ZlpUUfOhI443OHDm7uOtJIo6kYtl6WRCJhepPTlOuxp6rs/BzXCWlDEhDSsKbi7SzwDKx05RRM4v28VeWZ4qMcaYFmzeSSIJorNU6c2WbOC4aaNMCN8g2aj1TO3t5pwEmOjESkpygnZ27OKrLKoaIAmbLd+OyDmO+aEJorNQqsidkzJ2U5e3s9Hw8J/P1t2aKOM1Jh4OpKc8fzw1pJlFSjBZMyzWfkb775Lg5tnKFmiUKyTM6NvScJmqMPAqXJHktU7RHubyc1JDFK02Hkyydn+GOI5Sgw8WXpFub78l03ny3SSBENiaWdo4dTBmCZ9StVmjNmTs2VSrw4pT1I4M14d2UJk+9llvdWKwTRmLgfnrUnlaOIYx8mW/Ld1TuYg8BGQxMy0MycWdtLi8wNLHNGUJUo/EWCdmFhzLStLLS3nfp+X6+ofNTr8aVm3ZLLyP8eSnrjLDBF4WsIETsPm/N79G+ptysxcKfyRRvLLGAxxptz9gXQWbLL5B+r/a9Fqh8mHw6QX43RuyZsvjbcy/uRs3mj4U+6GN5ZgbIV+N03dCf5h6J/k/p/ufXEY9+Hxend+N1TIunzDufp8f9P9iVgOJX3QBog3v9kKfo3T5HQ7vz4/1+polZDh2k3Rt346bp/SHp8jpuvyk/p/ovs/1xKPf+Jtwp+ib5m67v34c0f1bmb/b+LYcSkm+279Ttz/M/SL7s1n8z9fhdO/OP6si+nUZR4cwfbe25t0JZg7rqsvjf69Uyf4nT9f8ArZkf1ZYlHpsR78kz7uj/ALF6T6us/kb6ovidfaXqf7J0briUeqr/AP/EACgRAAIBAgQGAgMBAAAAAAAAAAABAhESAwQhMBAgIjFAQRNRMlBhcf/aAAgBAwEBPwH9lUqVK+HayjKeDCNzoRyy9lsV6Eo/Q4xl3RjZa3VC3mZSPVUY6cFI0aMSNsqb+X0hUkp/ZGMvZaTj9uhGFNUzMrq3srhKbdTCVqoTjGXchFR7HscU+4qLsQSctR7uUlSdD26DI6GtRqpQTpvYcrZJkZJ6rgqs+IlG0roYuJbv4E/QmQmOZKQ3oYsrnv4TV6qaxLmi8bbJ/i9+vDL41/RIeEKDPjMZUgxPcqV5MvmL+mXfjm9MPjcV56leVI/wy+Zu6ZFTM41/SuZOvI3sptOqHmqw/u0/DXB+GvGXirxUf//EACgRAAIBAwMEAgIDAQAAAAAAAAABAgMREgQhMBAgMUEiURNAMkJQYf/aAAgBAgEBPwH/AEnNGbM2fkFK/wChUl6LmSLouXIyuuaTsibsiWpfoU5scpfYpyh4ZS1GXkpvfmqeDVytHpFMsODLNFGWVnzVPBqN52IuH0SlH0ZEH9InP00aLm1tSUEsSs7u5Co4+CpUueiNR2JOUvItoi8cuujeFxiQ9y2x/EbIq/NWhnBxRODjtIuJfRZj/wC9NNRzd/rn1tP+w0boU3Yd2JGmp4Q59TfBpFlIxuYMSSKNs1zuQzUUcfnEVUzRmad5VEKXI5WHLs1Omw+UfHXRL59LimZd7dhy7rGp0uPziYmlo/jV32pid+yUi/A0mrMWltO/rvTF0k7fpwfSb342LvW3KxcCe3IxcEHyMXBHyf/EADYQAAEDAQQIBAYBBAMAAAAAAAEAAhEDEBIhMQQgIkBBUWFxEzAygSNCUFJikaEzcHKxgqLh/9oACAEBAAY/Av7dQ/SWzybipHiu9lsaFUjq4BbdGqz+VdGkhp/IQpaQR0+hX6rw0dVc0Sl4h5nJHxakA/I3ALDJQD7r4fuVzXHuAr1Co5v+JTaenMkZeI1CpReHtPEb+6o7gJV4ujk3ksXbXEBbLZj9KXn/AIgqZAHRYNK+4cuC2nN7BbIb7hRdunmCrriXUD6whWovD2HIjfZJR0emw95Rf8ynis1Kkz7L0hgWwwwvR7wok3lFQIFuSGiVf6NQ8flO++E13xKuyFzXOVICAuSpdAUAFelbeKi4jVoK7Va4K6cl2VN7jL2bDt8uHJghQcysF6Vg0a/pxRc0ZWV9Hnk8b5Wd+SgZq871KPJc0hQBjKpR80iN8rA5ly90HO4rDyPUFCbU+V+SpmMAZ3wu4ObKp0zlmVGQCuUGF4GbljSW0yPdcrJKMCVDAJ/EK85r02lpVMu4X1fObCCqx4NZvlDSW/4FVDyavDB7raDB3UENnmMFepVXQhtWYqXAu43QnObQGxnDZQhmf7/SvMMquON1aTWPEho3ytotMskcFpDXCC2GouGa2MOUqi+g27UaIc55n3VRtcNfWecHtdktqOkIA2ePgccGkJ2kOLmOJmAMFTpYAUxAgYrFxI6qowcWlUhTaDWqYnfHObgStLAETdJ/ShSsysG2ybclgitHPQb57LSKhEXo1S1nBCwE+krDUZ33y/wyKz1ITzVfGKLGuI5SIlTN7oF4TQ691Cxy1GchvpHRQbZleiSpOMZIlbLQiHKbW9d8hNc+DPLU2mPI6BTSpGOcKWsq/pYUqkdoU+GR3KLq1EMZ3RNoAGMY77e+3GyQiCipBhbVVo7qG12nspGKhRYxvLE78WnIp1I+3ZYWA3liVjTC2aYWGCzt8V/rf/rf2UYiKV+eeNonJbJUWYqG2A1MWtxjf+iZpLBt0hB7KRZCgiQvmXpJKxwCix/O7v8AeOZs8WmPhH/rZBWI1qVMcWEot3ychzKk4nraWOEg8FleonI8uiwsyswtqO4U6QH7KBP7WG0FtAjeNluHNS7adrGm8SCrpk0z6XWZaumaRzcGj2txAKwlqwF4dFjueAgcysdo9dXtqFjxIKg4tOTrMrSm/m4u1ttoXw3XV6bw6efhg3mspPMrPW76l2lieaLawvAq8w3mfyNS4xpJPBU6X2tV5pMDALw6pl3A6+3THdXqJvdOKg4HyoY2VNTaUAeResvPMKKctb/tcnKCsleaNk/xbfd63fwvCZlxswV1+fPyMtrgUWuz8i/UkN4dVDWwPLutGKvPMm3Gy4/2Kh4/9U/I3ErFXvM8VuY15d6BnuhYfbohSZi7ieqlxnziOGY1QxvFBjcvol4Zt1fFObvozmWhiA+ihNqextNTngPooQTm2tbyH0UIWOb7/Rxayp7a8biPPKJscOWOvKlT5484KdRzOR8gjfu+oH/cNXHUqM5HfIXawWXvtK//xAApEAEAAgEDAwQBBQEBAAAAAAABABEhEDFBIFFhMHGBkaFAscHR4fHw/9oACAEBAAE/IemtDQ/TvU9AejxqdNSuk15/Sh010VqdNSv0nOh6laVKlStSpWlavW+vWlStAlSpiri107pY+pTn2K/uzd13Wkos3ygIWQOH/KFGrZVxJXp16PPpVAige7t4naPPFvX+rJWveTaO9CtwW/cLiE7tLLC/Ju5dP7RLNE8MYRXYZPc2ZtrbfDE/T11E8N07y9irj2EAiz5D3lATsOyXuNfMh/pM/mAXmeH+pwt+bQ+pjfF4Jdg79nzL3+dAAeOzt5PMPWNwV+nrSpUqJVYC1nZHJIl8o1lu64goYdiFBbdrgTRQ7K/MSyE71liSEXdtgF73lZ+Js0l2bma6ndIG6GUQql+C+zpWj0Gr0nSdRCWVJ8O9cso7SIf3KnFIJ5HabhSXZwbQG8e0o2B5iBUrwEdWYvQfFRZqXO8pZrtYkb3V9ifv4JOfrqelPXITsU93O/8AMdgy48EUqKXCGz5i42u8w7Tsp4CIvFaJREGLmsOGrLwxHETN+05dP8J/iP6kJxL6V53PzhDwLWfaOdswbTDUuW1M95tqYMNCBm7y+7Q8zZeFd1ibR9Gui+o6icQMy3W5nLuwE1JxOMXMS2P3iVmbtLIm6QWxZ7zMUqk5l2ZyVHtdXqrR6Ax6hLvCkZRih9RKHAe/aew0Rc5CfeDFKcG6dntx2ic3GiUSjXRguPrxBeCeYnwk5HvF22RiEoA/Nx0fTZetSoakrU3igDyv5IVD5fmCKgsXwTlpAPa386YmR7Wficim0YFuNWtS+J/6HtOJtNq/OIRSQXRZT3b/ABKwAeYLyxf6hDCQXesx9N6D0DUlwTeW9n7TPpAfcWq2QD7HCea7x8XKIdi3BMkah/HLN0Vtv+ZA5S1GDHO0vKb7CH9zFDM6F7T+7amXK93Dulm8C/EGQAzxcMj20eraX+gNLcrMp7QPipjvylXLtE3Lo7GIjgvvC5ErWosA2mFo9486jnIg6CEA3pjKOS64sfb1jU0OsmRRmzDUQCZ3omBNlVOZIQdpSi6ZiPcj2Ijm8C9pZMojMwN4AmVA4ADAoEfVrUh0mpKR3jg4Hmc6w1T4YdMzbzpK4MGlzPMp8m5/iuU/dxkWITNriqBvggdyBymTTCArsBXMf1RCZfOO8yEKFSoNzT3FxBkxc2VLZlVBWcYcWj608K0YiDt7kfZKQmBDe6u3rnpGt9anhjFHiU2qchmGKvMAg+Z4A1uxy82OYQE4xIfbB23oX4SMbsNty+agvA4mKhmFXvABlFu+r1vSdN6k46CW43f15gdtMLJgLJtFrb3jxAsImEPzG2QyGev9Rs5n9psLXE3VzkwXxEdGLOOp9M9BBNhSd5tsGV34RDGUyy/eOxHeGmT4iv22dgu1RpQAxOEDxO7i1viVIrJXbhGXH0WOp6J0EIRt1HzUSMFZeYc37wgX9oNOWboxBYEqYhG+Yy7seDQoe4x0dbly5fUy/UuXCUZWGWZ5UB3e/wBVcZ9h7TLLD2ZbUqLWOJizKH4gpZ5SU0xNDLMTfMOi+YO+cxi63Hf0WcelfQTDHLBdGAmS/b+omWvqEA+Zj7AjfVSihURIc5jQPikvsj8due2txdL1dH1DpJwmGg80FaEGIJI1K5lsEnz+aZoHtLnUeRTdLmPpUsqyGFqPW/ln+MvkExSZgng3lMU8kfWv0LxMwvJghB89tO5gjZTM39oaEbPSM/8AV0afMdpmH/iJ4uB5gHEBGXVs89n+yykFXiYHnZJnbvjaX75CFaCPn0L1Ou5k55RI82z6lOjaFTeMF7xFJ4dAJQbMyW/5p8yphjskoLYzRL9yt91/EODEpEwc+zp2VMar3mXRdtyZb3GcRGkrodeIdTNjyZVrM8gTbRLQzDbSph0ANg8PAmPz0wdZ3n8v9y4xU20oMBwcyjqMV/ux1UNv8z3Bjz4hFimVmVZOaZhszIo9mGAtP3wpihuPpWTdzwSle3biBwF2i8kCmFTKFrM40tUcNzDSbTCS/LLfdmb+6MK4ee8TU5m4y7wmo4+7tAm8Q2PH9O0elxzd5Z2gm4Mrx27ob6bI2niJA3ZvEdjHywYqG/Sanbns5geQOCKrpUNHOnhL7xAVAVvYLtLa/JDaqDLCUiOY+ZaVC7DhmLjsm0ZYXlO7wSzICXaN2A7TxQs2JzCG+iTebkqcSd/yR6DRKrl8vEqqrIZzEMdRoJxptHJ00QCVvORPd3d5iRud+LBl5lRKh0hhKzBnNiEvmU7v+jS9dz7l2hv0IcxYIQSs6u0JxOOi3o2zGxxkAdZEg6JibMyJ3l+HL8a3pYj2PaEN2jhiOSG1TnVh0cznodpvUoURKesnEcMWnMjtgqJhIyHDj2joAud3sQTCgwEIS45hkj9vUd/QZszibxnPS79G0GybKbGg2E1Mz/oQ2nEIwZExHObtHo56zR3mxPOuznoejiGGLhps2MVZSyOh+KITnTAOiykFxs+s3Oju05nHXejsdFsOjsldPZ1tmg3G2KxNgzCeg8db9vXmMdodd1KrxcHiOydiHLvMB+/Q2CbarcWXRD+Sc/fr56naKve1fQu0VJRmx7kfssRH0CJku7KUyivxKuZGO2m2Eu4wBFuD8KWK6INI2ek4V5Iwbl5OtlzdcwPm5gnzmWcvxMHKwu1T2WNBBJkjTkmRGzDkmzEPvlGymA5MKENtDqdLimwYKm/V6GMdDxI4JzAAXHO2pRBj8hO7TmPZvKmoZ2Y4lljz/DmEBDRcvruXNypte2mw6LlxYxjFmDhe0+iFPNn5GlUjeyf/2gAMAwEAAgADAAAAEKpsmNjXtpcZWceTWUSdfQDoyssmvrzV92z6NaXyYVWGkjspjkjnqUVCcoBENIJADHolpMKuooPQnkpJLAAKBFkutHtqTNfTDHyTGDOGrCAJMArqjrcke17FjAHEKHPFAKGopD5dFRgPrhKuCKCulNAGBBGIj6KN4P8ATJZpIIprIzSijiu/J4I6KBpar4op5ghgDAH2eFt/MMYY6xZZQw7AZ4JAgCjO8z3J4ppoLZIaJopayx5mIU/SpaY44KbrK4Z457n/AK5FT1SS2+qAeOOmGy1hH+GzByXt7cCy8aaKgEXmvpDE5PdEUE03qc2iMLwQcDMh6cUomCF66OeC4oe2c0zzkoIBUIIJI8r08x8MgUcEosIrlBXdFcv3leocky4QQsu/bNrxZBY4JS0YwQ2CI8ofXRVrBNBNTC6OQoA4+scs9t9DNtxRBKHOV//EACURAQACAQQCAgEFAAAAAAAAAAEAESEQMDFBQFEgYeFQcYGx8f/aAAgBAwEBPxD9SQS8vD3g3x4C9RL40CSjkg1BveWiIIgcxx4G4gWoZWUmG9wiMEEcCQCXSlrvHMJU5YvJSO6MDdRhxiVMqYj9b1W+CD9Jf70XjOM4vHsbnDFQC+kFKbqJ7Eoo9pY4gRbEydSnfct3LTfqc53Sd6iFtkKq5f5hjUXAZlZghKylb9VvSoxLXqWmmyu+AOEy0yxfJA+p9ARN3rfSRbbhg5evuUuIKOUGYeNxJFuoo2Qx/o/MuMX8joWcQXcC/NBFMr4Iww+0Vd/T703+gmEqJWopx8R1HzV0EchLk/b+Zx8hpuDeio8N9aO3wiKnxlZ4r6j4ipn/xAAkEQEAAgICAwABBQEAAAAAAAABABEhMRAwIEFRYVBxobHh8f/aAAgBAgEBPxD9RuC1H1cIvZC072WYMw4sUA6ghsma74BlmpGRuNMwtcDqbyqv3ueEwkBXEoRUZBNyuHcLl52iFxlCexHEZab5Y4UWK+MPE6AJVbE/OD+prkQ53PmAoM3CJo/Mdh7aH4Y9LCdwixAFEzBtkgeolQ9sD52psCTF1MFdQ/SeyF2ImaNRhtQhh3Xof2iEbLOAS5j3GK9ue+7YyjZKitMo9z8gwU3294EVtxm6fZLzMWmMWIkzL6DkIdl8Je4y/wCT/JbBl1/hCDJ9IB8x2iseXhCUkEen2fIKL7J/iU75uKah+CrBHzXGQWQz22/zi/AjDcVl8UL4YPQ2PRcVxZTk30bdB2Hi75d9G3SuD4VHfR28vUJirwI78DkYm3ix1w6j/8QAJhABAAICAgICAgMBAQEAAAAAAQARITFBUWFxEIGRobHB8NHh8f/aAAgBAQABPxAbMwaYmJXmUSlxEJhKagZVM2wp3ElZuBDEu4FGJXcp0Ss1AqVbM3UrM5jjUzUL0Srcww0QW5IGK+GBmVBEsnFMwTBcQDE3PEwTKziBRBxKjbMwZuZJzKYHcMZpKZTURGOoJWZRGKuU1U5mnMuOWO7Ivj4rGJ7jFQ+E7gUYJpzmLnU4lK/BRKJXUDE2lZgZnEPCV1Kg+KziBK7jlNJWNROfg7mFiA4m2VKojfEOpWZqLmbcSqlNxB+K6QIIDKSVic1UK+KxKzAzAxmHqOEDxA7qpvc3h4xUsfInj4IjKzBiE3PEbgcwCDMbmOpdsdx1CqzGBiVRcISiUDggeIZZlQ6TbUK1UC5kzCIGmgLV4gpov7SaH5nhIwb+oXAOatn0plGoxsL2Mw6TAd9WK/cLMQihvWT4UXKiSqjUSEYkqVGKriOTUqotbl5mcWQDknuPCAwHcYQ1MwWEKhlfwGLJRAadEZSyXgeaMv5hajWJQeY68K3LktacU+JczWV2+lgI1TApP5Dm5ZG+0fRzR+GLPmNNA/c32HlXlw0nhJV4JLH1ZfZVPiCUK7j/AB1AuVjUTEq4juB8MrEZeJUQJSkalTD8AwO5vxDeJQzAxAZVsrMCoQXiJ8tgO6F/R5i4dSuwU1KC6FwBXyD9RRiu9zxgwsb+L1dHlWMHbAb7FUvoK/pAgu3K23+AfefELBI0bTt/9SrAa1kHm9xdRHGL6IANtaMq/D/3E7lnyuq6pzWGWKrFY+HpOSMVErUqJmJ8ZSbJXw5+MXHUCVArmfcruBC4a+FfAgV4geHkaAzHuO5F56McHf1ALFLXSte+Zmxhgf8Af5hd2bHo9vb5hw1QPYeXz1KRuRzfQsn1Eewrr9vLAWvatX14+py4c/Ug4PbClXyKj+wAlheSrx+oBFWwHI/1KGeca2A44H6iZazGEPhUrETMpqJ1MwSpomi0jKVqNkDiVWZsmkM8Ss2fFYlYghuHgKLMXP1YvzLmrUIbGxUcLsgOtS+AsbV+pQ4sgTfiHDAMTfPJxOQMaF3zUGgrhRURajmgP3KqAFOC2LywLSieI4otgn6MuAIRqR1kiYgHpTHmi16l1tcZbm6Nx1EIkSsyuZtDEzHE3MErOY3qcy6IZgdxGHUquIOJx8VAdQQ8XNCU84Iy8QmQuC6NEYQGWN26l4pS1Wn+4JAOhcNFDXEHlEA0DMMPwm8DEZCHuFewJg3jfuJl0Kj7B/qaxFgH6XsgcxSnzr/ECokqpVEa1E8QG5piSy9TEZUSUVUumZr4vOoNkrOILCblfAAWeIdhwl9BGILWrfej8zGFtFIZ1qZ4gAjITAR+YJLDEEpmn9RcgoSyk3CpLuCzvuXdFJazAcQMFReq87YH+A/UA83ELjHcoI6+E5jnmUuaImJcVeCLmzU3L+E5gqB3A5hAxAmGIZVVfmN7mwpBLKOImX0D8yimTbad1xBY6CMQB4lUaVP4xAKNeYC8ASxUCQf3GMD0YJo1rTN+L1BbT9Qn0mCsAWeo9hUd5mmoxy/F1xKUlolZmTibIkatomgwOIlfB1AgExAh6gECE1KAyI6UEf3UCjzh4ohdtds0AIIIvQXjxA1YnQQP5gE8AJy+pnkVbMC7LyEo3nTqKRgoWB5b5iECNCK/++Y0xU7mPvmAcLKFE/g19MHwRtxbT/MA/wAmrU/YTao7gPUQNx1ZMyrZiLRiPmOo+Jt+JhN8wzxMp0ghcruCEAQM/BsSEHBf4NMy/oJTAME6Gbl46lCxMSh3l4hZXRU+yH7lbTZOntsHEYIVKU4TwzGsMxXgTKy1HtEqjlHA8srdVR9hdO5xxcwAR3vsCI+0Dgqwb/HDLmlEq9hv9RiBBqEBSH2TtKiFZjUaqMCVE+46i2RVFYwxBi4BUzUDOZgIQYIEV8wMyj3DWYrO5VspY3fLmLAQ9sRTF0AbVuoAVqtix6avk6lSFE0tsIDtKqgqVVobAHNmReSqwQwt8xC05xVfkhVgUuFA6Ao5OofIBZcbLLpe45P+9MWzZb/Md9EVs+29qrDVV1Tt5eZh3S/NqEoLXOzKdXgl2rahXzUSppBNRjiAOZzTHhHCMQiYlPEKqDeJkivUGGYEDuULDEHiLENQAUjS1kj2Slu2KGwR7qUCAVmVyK+okq06P2JZqT2X7hBJo61KoWjBiXcDgxRNlVQlLw+Mku1v1Ud1PJGxskfiKdpNGbv/AOwsekRzuNRG4xYEajeoxc1G3iOGDUB3Ar4RzAGUmYQMwhC/iYz5V9f+MsVlXkB/DCMx5rcRhD7IA0CuovcCWkZjNF6l5WPKRATNXqWtsgd/+QJQEuEsUR4LShWd4hXV2oop5g1GACLEdS8y8yqcTMSotRcZiW/DuODULTITMGNQQJR8bmkCBiYsaww6F6GHNIQ2o2gG9EwhvVMdw463DCh7lmpXriLj9gy6wZZtGwaHoLjDgobHQcxpdoMx7FIfJuZXqFFtjctWhiGDkSiVyXoM1tfqHdRp4icxwQ5xmJKYmfh1G7i1LviX3B8zcCBCqgMcGZfUBhe2GYNMRcOOoCnY1KkWz0qNhgCl5zKQlDoALu4jwizN0QIXvKVj3zHXvU0ni4VoMK5t4ZY0O88+YJZgEawf6oESl+ibspEziDxHgon7EQqJTmNVEtu4n0ym9xxGcRZcUhKEmkxUHMvqEGXcuDNEWZcGVZzqLpgkxWT0N+5swBUrjxBLrakhimXIjKkqQl+gllk0k36qM6gNv4EzB+VyZv6S5G1d/jqrleqC5o7AIlcOrPMPdY4Llq1SbDlXFMrksBVVZ35jHXwWb3PU+ossgmZVkSNwWTn4NwagJxD4EcYhmET3EKNPDfD+X6igHAzqVOTrEdgHlAfJKxpdSq5N0NDA4QKsBr2xHWDFriSuW0peZRALFkX09F2uAaXrNTFOFesn80fcTt5l7mBESUbSwi5lxLjhisiNfC0RFywwUS8y8wYZlS9ZnqDCVll9S1gwobr+CUkEVWW4u2H1h8kxIge+IwxqlB4YSGKsGnq42UOGmo/VLhK7DMp0FtqGYB3wGiGtoBsu+oogdFhFKqZKsRUyWGdw9u36jWJupmxzuMZ7l1iDFl3FiKLAs+DPMNQPMHMOoeIXLEvzBpzLLizMoZgOlm56BR+YgDUDSQc2i2I4V5i1jG+ftE7425p/EOGVNXqvMomkYVBuKZa7XDjiLg1bI3/8hRlUP97mfMVaLQ9mbqOLAVNsSNGoio4TaXG7nMS+Ykwfgbr4fECGIGYbhjMvEGjEuYQhZxFft+HOJgkiC2m/kH5TKvkDsw2af2Q2EuZ3JEaQ68zINXAW12xMOZ4D/sx3xsXdvOJn72O4DSJwag6oPZg/olr+BcVFziMW0jnETErMcaje43FQixRIL5JfcKqYCFLLqXN8w+F2Q3klbhqKFRbX1wQqARKRhid+i7+HzdPDjqFEq5yLg0F/25VBKGFMKi6qJCN7sg3Gy8ceWOom81YaiDU0MQZE/Q/wsoJTftRxFxccMwKi4m2Zc4gzMTwYrzFg2RcYgyjiGpcMcQZ7izFExC6lS+YWF3iq/RzHSF/itEAyoMEcFxldjbA7Eg3Ipto8vPh59zoqxTcWYzGHWPMUIAGxjcAlOmt+Irpu8H9kY0Euw6qAUmL+4nUkE4Q/xFZ5USkjL5yV+E8OiqixLKixTmDLUjXccRaZzuPUJUHGIKXAGag5lt1CXCloVBPeM++Y6J3DD0f9gLdA0QrAVkDcMBNi5piBeYw4p2yV7XyF/wDIfuDmAeNkf0fpOeDyOZjoKtXMYjGgJqcA5im/poq/ubqmskGBp0yRAKO9UuhTq9/gxkIvb+Iw66FMqXTUuooEW2M1GB7jQQYgAXDUsnEPENTapRXTxn0bYlTeyw9QJmA6NTkdkVZqupfUWOJaC1WhQYh6huV+2P8AIPD5lnEGw3/AP3G5S2+Yraj2kUzh6WZXquNQ51pCGht7u6P1FCwF6O5fuCJu00Rao2OliOBhzcOBf7l6ocn/ANIaupzfw3G6kYRKSLOI7ljcdziOYsEWEMsCHqYJdpPD6OWXanxW/Rohh4Gj/wAjqa81EKVXzFpMQLK3UtAVTPlIAMqYC3BEGYoynR3KpK4cJ0nT5JzxqH4HJ4fcMI28zhPxFEDLiJqJSWqCZIktXuz2sN4CVS6bR7X+ISMDzR2e+mIcPqWSWtEyzse5WRfTmLT1NPuJ4PKdD13MQUBUkeYtwxuX1PUHE3ESEJsPR7HiNjHnif8Av3DgaFFKCBIsOiI2LGWF1EJDEdA47JhwZWZUBglBBFosYlFwm/AHMzMvP7h14lAOgcECKI4dMuIopBv8kburVPZ6ckEU7l40eYfUoZN+h5dv4lQOf4fHwTCE00bM2cQQgDJ178wZV7gDogv0gDzDdiCIkzlQ/coZDCKDxbyRMb6EeomJVRaIrJz8MhkBx5PBNF5uR7e5UaoMBCkmHuDNMQZJdVJWcmI1yqgtCOXSMOsGTwOIpQtvDwdTFWKQ0uqlCLOHkgCiDgQ2JfSzMQ1W84OyCCEitf4V9SrAfv1H2pNe4bLBZdPxAB1eIgY6mBMPaD5lmTc09QtkL6bNQFwTEM/+MpUv4u4kxLqXo7ysKBQYGgdQmTLxBLDJKMmyDoiZnRgbsItQWmYg7lWsYMssrITFwJQxTFWdS6inTCu0WnPEP9mFjBa2G2+ejxLMJytQK6lckETPxxAvyJkRiKjsJcdcSiniAyFNjycxizsfLj6i5+CvENwQMmeA5X1KUpz2+Xy7mNuiogh1KJZKG4jO8MTJA/MAomEzliDtLLgnDidkoYLzLgwyyjKjStD1EWRemAVjDKM0RMyonwx4lTZLoalio2R36Kgs9WuLmCRjfI/uPUTOH4GGiYYwq/B/6/xBzy5huWRjcnMFhMlyI4Fy63KzcHggxUwFJKxUMRIS4olM0za3KDYsqD9zGU+5i6ialZjDZEykFNTYgbCWlQwTHwsxv4GEOco74ZYNWb2skEpuC+g8XBt/EGEIBwGAg5hz8zV3TM5jiKhn1YGdTmFdfAQZMNUyio6icwaMzZuZqZFdwXdxiENOM4j3xc4Im8wDDONRR5l4xN7iOZr4owuwYwX3Dn7Ehhnhu/Z/cXMrqVB5f0Nv2/xMR8MCR2suvzLimYDmrguvMCo11NS4XMHOot/NbmZKzbuOo+mUHiC7HDBcqUpJVH3K3NpVQcTMHlmPMa6h2nJP5ENldLB2p+0yfxAjTh5IX3Kk5Be+f7gaxCsJdEVJpxNtOklHIIS3yRWvieYzmOpVsqDLxPzCyXTM7m8WPsGahsvEHhjiFvKOTENE4mIobjRtgO5fJGnWYhv6ZdBi1/E1aMExVT/ZI1BRgrKIgI8zcQ79QEReocRUjxFr1cXGPgouXXMdYhuu4DHHzeal2Q5tjw8onMOmXVJSaIqNy8krMd/CRZxQy5WSzn5wxNQIB4X6mCtiv7P7lYgRm8ERGoOKYsoOJiZUiWcNkrpUCyME3eUXqE8T6lviU2ZlZczUZzc8y5nGQ+H5JyQ7hz9zCRCfUtzGsMdRiesUyYjj3mKueyD7ly2AgCTBg7Yu1C4A78oZfxcppMRulYSQgN6rxAClCYkK5JRCoIzWd/XMK4u3iWVN+wvqZGXCZszG+5WJcvFxaIrUSIa/mlhAMxBrxAN8OYsRtjvMuPw3FhIwwAxCUNFl9E4sU2Yh4laf3Ms9QNKKoniIoVcL64/U59lTAIq25IQszOWZiB0EwZkS1VXRoYVjbk/DUc4cxfQQ8mZQpFePheqj5YofUXNEzTLIaiNbIkx0WfUVEavJECtfRUOKvFQPxBmVZ+W7jjzHEJEo4UqNN4AiM8HfMRu4FwRLimBjI/B/FQWxZpxF03DRVXYi1n3ByZI7LU7uMBIZNoe2n8v4gyMwhUzMVDlcBc+5xlYo8RTxGrjg3PpHlEyOYr8dIOKgts7g7ilYg4bqGWIxgii6jsuaWNxxyU6fuFcdFF9xYD+olglyxxXiISsFvDh/qf/Z" alt="Ashish Vishwakarma" class="hero-photo" width="168" height="168">
-        <div class="photo-badge">AWS SAA-C03 ✓</div>
-      </div>
-      <div class="terminal">
-        <div class="term-bar"><span class="term-dot t1"></span><span class="term-dot t2"></span><span class="term-dot t3"></span><span class="term-title">ashish@gurugram:~</span></div>
-        <div class="term-body">
-          <div><span class="p">$</span> <span class="c">whoami</span></div>
-          <div class="o">lead_infrastructure_engineer</div>
-          <div><span class="p">$</span> <span class="c">cat</span> current_role.log</div>
-          <div class="o">KlearNow India · Oct 2021 → Present</div>
-          <div><span class="p">$</span> <span class="c">echo</span> $STATUS<span class="term-cursor"></span></div>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Ashish Vishwakarma</h1>
+        <p class="role">Cloud &amp; Solution Architect, AWS · Azure · GCP</p>
+        <p class="pitch">I design cloud platforms that stay up, stay secure and cost less to run. Over 11 years I’ve gone from running servers to owning the end-to-end architecture of a logistics SaaS platform, where I lead a team of four and govern a three-account AWS estate of about $70K a month.</p>
+        <div class="cta-row">
+          <a class="btn btn-solid" href="mailto:ashish.mnnit777@gmail.com?subject=Solution%20Architect%20opportunity">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Email me
+          </a>
+          <a class="btn btn-ghost" href="https://linkedin.com/in/ashish12041993" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.5Z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/ashishmulticloud-dev" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            GitHub
+          </a>
         </div>
       </div>
+
+      <aside class="card" aria-label="Quick facts for recruiters">
+        <img class="profile-photo" src="data:image/jpeg;base64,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" alt="Portrait of Ashish Vishwakarma" width="480" height="480">
+        <dl class="facts">
+          <dt>Status</dt><dd><span class="status">Open to new roles</span></dd>
+          <dt>Target role</dt><dd>Solution Architect, Cloud Architect</dd>
+          <dt>Experience</dt><dd>11+ years (9+ in cloud)</dd>
+          <dt>Current</dt><dd>Lead Infrastructure, KlearNow</dd>
+          <dt>Location</dt><dd>Gurugram, India</dd>
+          <dt>Notice</dt><dd>60 days</dd>
+          <dt>Certified</dt><dd>AWS Solutions Architect – Associate</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <div class="outcomes" aria-label="Measured outcomes">
+    <div class="wrap">
+      <ul>
+        <li><strong>35%</strong><span>lower cloud costs through FinOps</span></li>
+        <li><strong>99.95%</strong><span>workload availability on EKS</span></li>
+        <li><strong>60%</strong><span>faster deployment cycles</span></li>
+        <li><strong>45%</strong><span>faster incident detection (MTTD)</span></li>
+        <li><strong>15 min</strong><span>RPO, with RTO under 1 hour</span></li>
+        <li><strong>~2 hrs</strong><span>to provision infra, down from days</span></li>
+      </ul>
     </div>
   </div>
-</section>
 
-<!-- CTC STRIP -->
-<div class="ctc-strip">
-  <div class="ctc-inner">
-    <div class="ctc-item">
-      <div class="ctc-icon">💰</div>
-      <div>
-        <div class="ctc-label">current_ctc</div>
-        <div class="ctc-val">₹14 LPA</div>
-      </div>
-    </div>
-    <div class="ctc-divider"></div>
-    <div class="ctc-item">
-      <div class="ctc-icon">🎯</div>
-      <div>
-        <div class="ctc-label">expected_ctc</div>
-        <div class="ctc-val">₹25 LPA</div>
-      </div>
-    </div>
-    <div class="ctc-divider"></div>
-    <div class="ctc-item">
-      <div class="ctc-icon">📅</div>
-      <div>
-        <div class="ctc-label">notice_period</div>
-        <div class="ctc-val" style="font-size:1rem;color:var(--amber)">60 Days</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SUMMARY + TARGET ROLES -->
-<section>
-  <div class="container">
-    <div class="sec-label">profile</div>
-    <h2 class="sec-title">professional_<span>summary</span></h2>
-    <div class="summary-box fade-up">Results-driven Cloud Operations and DevOps leader with 9+ years of experience across AWS, Azure, and GCP, spanning DevOps, DevSecOps, Site Reliability, and customer-facing technical delivery. Proven record of deploying and supporting production cloud platforms directly with engineering and business stakeholders, cutting deployment cycles by 60%, reducing infrastructure costs by 35%, and improving incident detection by 45%. Skilled in translating customer and business requirements into scalable technical solutions — a core strength for Forward Deployed Engineer and Cloud Ops Tech Lead roles. Deep expertise in CI/CD automation, Kubernetes orchestration, Infrastructure as Code, cloud operations, incident response, and DevSecOps. Actively pioneering AI DevOps and LLMOps, integrating K8sGPT, Claude MCP Server, and AI-driven automation into the DevOps lifecycle. Experienced in agile and scrum environments, partnering with cross-functional engineering, product, and client teams to accelerate delivery and improve reliability.</div>
-    <div class="target-roles fade-up">
-      <span class="trole">Forward Deployed Engineer (FDE)</span>
-      <span class="trole">Cloud Ops Tech Lead</span>
-      <span class="trole">Lead DevOps Engineer</span>
-      <span class="trole">Senior DevSecOps Engineer</span>
-      <span class="trole">AI DevOps Engineer</span>
-      <span class="trole">LLMOps Engineer</span>
-      <span class="trole">Cloud Engineering Lead</span>
-      <span class="trole">Platform Engineering Lead</span>
-      <span class="trole">Platform Security Lead Engineer</span>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience" class="alt-bg">
-  <div class="container">
-    <div class="sec-label">career_timeline</div>
-    <h2 class="sec-title">professional_<span>experience</span></h2>
-    <div class="exp-list">
-
-      <div class="exp-card fade-up">
-        <div class="exp-top">
-          <div>
-            <div class="exp-role">Lead Infrastructure</div>
-            <div class="exp-company">KlearNow India Private Limited · Gurugram</div>
-          </div>
-          <div class="exp-period">Oct 2021 – Present</div>
-        </div>
-        <p class="exp-desc">Leading cloud infrastructure and forward-deployed platform engineering — architecting multi-region AWS infrastructure, Kubernetes-based microservices, and embedding security and observability into every layer of the delivery pipeline, while serving as primary technical point of contact for cross-functional teams.</p>
-        <div class="metrics-row">
-          <div class="mchip"><div class="mnum">99.95%</div><div class="mlbl">eks_availability</div></div>
-          <div class="mchip"><div class="mnum">60%</div><div class="mlbl">deploy_speed</div></div>
-          <div class="mchip"><div class="mnum">35%</div><div class="mlbl">cost_reduction</div></div>
-          <div class="mchip"><div class="mnum">45%</div><div class="mlbl">faster_detect</div></div>
-        </div>
-        <ul class="exp-bullets">
-          <li>Designed and executed secure, scalable VPC architectures across 3+ AWS regions with multiple AZs and public/private subnets — improving infrastructure resilience by ~40%</li>
-          <li>Set up Application Load Balancers (ALB) for path-based and host-based routing across 10+ microservices with zero-downtime deployments</li>
-          <li>Oversaw 50+ EC2 instances across production, staging, and development environments — achieved 99.9% uptime through proactive monitoring and auto-scaling policies</li>
-          <li>Containerized 15+ apps with Docker on EKS; 99.95% cluster availability, rollback under 5 minutes</li>
-          <li>Managed EKS clusters with HPA and VPA auto-scaling — 99.95% availability and 30% lower node costs through right-sizing</li>
-          <li>Built 20+ CI/CD pipelines in Jenkins with SonarQube quality gates and Trivy container scanning — cutting release cycles by 50%</li>
-          <li>Developed 20+ reusable Terraform modules — environment setup reduced from days to under 2 hours</li>
-          <li>Designed serverless apps with Lambda + API Gateway, cutting infra costs by 35% vs EC2-based solutions</li>
-          <li>Centralized monitoring with Datadog, Prometheus, Grafana — MTTD reduced by 45%</li>
-          <li>Implemented HTTPS/TLS via ACM with ALB and NLB; ensured PCI-DSS and SOC2 compliance</li>
-          <li>Architected S3 with lifecycle policies, versioning, and cross-region replication — costs cut by ~25%</li>
-        </ul>
-      </div>
-
-      <div class="exp-card fade-up">
-        <div class="exp-top">
-          <div>
-            <div class="exp-role">AWS Cloud Engineer</div>
-            <div class="exp-company">Sysnet Global Technology · Gurugram</div>
-          </div>
-          <div class="exp-period">May 2017 – Aug 2021</div>
-        </div>
-        <p class="exp-desc">Full-spectrum cloud engineering across AWS and Azure — CI/CD pipelines, containerizing legacy systems, managing Kubernetes clusters, automating infrastructure with Terraform and Ansible for 5+ client projects.</p>
-        <div class="metrics-row">
-          <div class="mchip"><div class="mnum blue">70%</div><div class="mlbl">deploy_effort_↓</div></div>
-          <div class="mchip"><div class="mnum blue">99.8%</div><div class="mlbl">client_sla_uptime</div></div>
-          <div class="mchip"><div class="mnum blue">80%</div><div class="mlbl">fewer_errors</div></div>
-          <div class="mchip"><div class="mnum blue">65%</div><div class="mlbl">fewer_conflicts</div></div>
-        </div>
-        <ul class="exp-bullets">
-          <li>Built CI/CD pipelines in Jenkins &amp; GitHub Actions for 10+ projects — releases improved from monthly to weekly</li>
-          <li>Containerized 12+ legacy apps with Docker multi-stage builds; image sizes reduced by 60%</li>
-          <li>Deployed Kubernetes clusters (Minikube, EKS, AKS) with Helm charts across 3 environments</li>
-          <li>Wrote 15+ reusable Terraform modules for AWS and Azure; setup time cut from 2 days to under 3 hours, provisioning errors down 80%</li>
-          <li>Prometheus + Grafana with 30+ custom alert rules; 90% of issues resolved before customer impact, SLA compliance up to 99.5%</li>
-          <li>Automated patch management for 100+ servers with Ansible, saving ~10 hrs/week</li>
-          <li>Led Gitflow governance for a 15-person engineering team; code review turnaround cut by 30%</li>
-          <li>Deployed and managed AWS &amp; Azure resources (VMs, storage, VNets, RBAC, NSGs) for 5+ client projects supporting 20–80 users each, achieving 99.8% uptime SLA</li>
-        </ul>
-      </div>
-
-      <div class="exp-card fade-up">
-        <div class="exp-top">
-          <div>
-            <div class="exp-role">Associate Engineer</div>
-            <div class="exp-company">HCL Technologies · Patna</div>
-          </div>
-          <div class="exp-period">Aug 2015 – Apr 2017</div>
-        </div>
-        <p class="exp-desc">Enterprise IT operations — Windows Server infrastructure, Active Directory migrations, storage management for 200+ user environments with near-perfect uptime.</p>
-        <ul class="exp-bullets">
-          <li>Resolved 50+ tickets/week with average SLA resolution under 4 hours for 200+ user organization</li>
-          <li>Configured Active Directory, DHCP, DNS, LDAP, ADFS — 99.8% uptime across all directory services</li>
-          <li>Led AD migration from Server 2008 → 2016 for 200+ accounts and 15+ organizational units with zero data loss</li>
-          <li>Managed DAS/NAS/SAN storage supporting 10+ TB; zero unplanned downtime over 18 months</li>
-          <li>Reduced storage consumption ~20% via DFS, deduplication, and quota management</li>
-        </ul>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="container">
-    <div class="sec-label">tech_stack</div>
-    <h2 class="sec-title">core_<span>competencies</span></h2>
-    <div class="skills-grid">
-      <div class="skill-card fade-up">
-        <div class="skill-icon">🤝</div>
-        <div class="skill-title">forward_deployed</div>
-        <div class="stags"><span class="stag">client-onboarding</span><span class="stag">solution-impl</span><span class="stag">tech-delivery</span><span class="stag">prod-support</span><span class="stag">stakeholder-mgmt</span></div>
-      </div>
-      <div class="skill-card fade-up">
-        <div class="skill-icon">☁️</div>
-        <div class="skill-title">cloud_platforms</div>
-        <div class="stags"><span class="stag">aws</span><span class="stag">azure</span><span class="stag">gcp</span><span class="stag">cloud-migration</span></div>
-      </div>
-      <div class="skill-card fade-up">
-        <div class="skill-icon">🔄</div>
-        <div class="skill-title">ci_cd_pipelines</div>
-        <div class="stags"><span class="stag">jenkins</span><span class="stag">github-actions</span><span class="stag">gitlab-ci</span><span class="stag">azure-devops</span><span class="stag">codecommit</span><span class="stag">harness</span><span class="stag">argocd</span><span class="stag">gitops</span></div>
-      </div>
-      <div class="skill-card fade-up">
-        <div class="skill-icon">🐳</div>
-        <div class="skill-title">containers_orchestration</div>
-        <div class="stags"><span class="stag">docker</span><span class="stag">kubernetes</span><span class="stag">eks</span><span class="stag">aks</span><span class="stag">gke</span><span class="stag">openshift</span><span class="stag">helm</span><span class="stag">karpenter</span><span class="stag">keda</span><span class="stag">hpa</span><span class="stag">vpa</span></div>
-      </div>
-      <div class="skill-card fade-up">
-        <div class="skill-icon">🏗️</div>
-        <div class="skill-title">iac_automation</div>
-        <div class="stags"><span class="stag">terraform</span><span class="stag">opentofu</span><span class="stag">cloudformation</span><span class="stag">ansible</span><span class="stag">hcl</span></div>
-      </div>
-      <div class="skill-card fade-up">
-        <div class="skill-icon">🔐</div>
-        <div class="skill-title">devsecops</div>
-        <div class="stags"><span class="stag">trivy</span><span class="stag">sonarqube</span><span class="stag">sast</span><span class="stag">dast</span><span class="stag">owasp</span><span class="stag">waf</span><span class="stag">guardduty</span><span class="stag">kms</span><span class="stag">secrets-mgr</span><span class="stag">rbac</span><span class="stag">pci-dss</span><span class="stag">soc2</span></div>
-      </div>
-      <div class="skill-card fade-up">
-        <div class="skill-icon">📊</div>
-        <div class="skill-title">sre_observability</div>
-        <div class="stags"><span class="stag">prometheus</span><span class="stag">grafana</span><span class="stag">datadog</span><span class="stag">efk</span><span class="stag">splunk</span><span class="stag">cloudwatch</span><span class="stag">cloudtrail</span><span class="stag">azure-monitor</span></div>
-      </div>
-      <div class="skill-card fade-up">
-        <div class="skill-icon">🤖</div>
-        <div class="skill-title">aidevops_llmops</div>
-        <div class="stags"><span class="stag">k8sgpt</span><span class="stag">claude-mcp</span><span class="stag">llm-automation</span><span class="stag">genai-pipelines</span><span class="stag">rag</span><span class="stag">ai-agents</span><span class="stag">mlops</span></div>
-      </div>
-      <div class="skill-card fade-up">
-        <div class="skill-icon">💻</div>
-        <div class="skill-title">scripting_languages</div>
-        <div class="stags"><span class="stag">python</span><span class="stag">bash</span><span class="stag">powershell</span><span class="stag">groovy</span><span class="stag">typescript</span><span class="stag">yaml</span><span class="stag">json</span><span class="stag">git</span><span class="stag">gitflow</span></div>
-      </div>
-    </div>
-
-    <div class="prof-grid">
-      <div style="font-family:var(--mono);font-size:0.9rem;font-weight:700;color:var(--text);grid-column:1/-1;margin-bottom:0.5rem">proficiency_overview</div>
-      <div>
-        <div class="sbar-wrap"><div class="sbar-top"><span class="sbar-name">AWS</span><span class="sbar-level">expert · 95%</span></div><div class="sbar"><div class="sbar-fill" style="--w:95%"></div></div></div>
-        <div class="sbar-wrap"><div class="sbar-top"><span class="sbar-name">Kubernetes / EKS</span><span class="sbar-level">expert · 92%</span></div><div class="sbar"><div class="sbar-fill" style="--w:92%"></div></div></div>
-        <div class="sbar-wrap"><div class="sbar-top"><span class="sbar-name">Terraform / IaC</span><span class="sbar-level">expert · 93%</span></div><div class="sbar"><div class="sbar-fill" style="--w:93%"></div></div></div>
-        <div class="sbar-wrap"><div class="sbar-top"><span class="sbar-name">CI/CD Pipelines</span><span class="sbar-level">expert · 90%</span></div><div class="sbar"><div class="sbar-fill" style="--w:90%"></div></div></div>
-      </div>
-      <div>
-        <div class="sbar-wrap"><div class="sbar-top"><span class="sbar-name">Azure</span><span class="sbar-level">advanced · 82%</span></div><div class="sbar"><div class="sbar-fill" style="--w:82%"></div></div></div>
-        <div class="sbar-wrap"><div class="sbar-top"><span class="sbar-name">GCP</span><span class="sbar-level">advanced · 78%</span></div><div class="sbar"><div class="sbar-fill" style="--w:78%"></div></div></div>
-        <div class="sbar-wrap"><div class="sbar-top"><span class="sbar-name">DevSecOps</span><span class="sbar-level">advanced · 85%</span></div><div class="sbar"><div class="sbar-fill" style="--w:85%"></div></div></div>
-        <div class="sbar-wrap"><div class="sbar-top"><span class="sbar-name">AIDevOps / LLMOps</span><span class="sbar-level">advancing · 72%</span></div><div class="sbar"><div class="sbar-fill" style="--w:72%"></div></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- AIDEVOPS -->
-<section id="aidevops" class="alt-bg">
-  <div class="container">
-    <div class="sec-label">frontier_work</div>
-    <h2 class="sec-title">ai_devops_&amp;_<span>llmops</span></h2>
-    <p style="color:var(--text2);max-width:600px;margin-bottom:2.25rem;font-size:0.9rem;line-height:1.65">Pioneering the integration of AI and large language models into the DevOps lifecycle — reducing toil, accelerating diagnostics, and enabling intelligent automation across the platform stack.</p>
-    <div class="ai-grid">
-      <div class="ai-card fade-up">
-        <div class="ai-top"><div class="ai-icon-wrap">🧠</div><div class="ai-title">k8sgpt + eks</div></div>
-        <p class="ai-desc">AI-powered Kubernetes diagnostics delivering intelligent issue detection, automated root-cause analysis, and faster remediation cycles on production EKS clusters.</p>
-      </div>
-      <div class="ai-card fade-up">
-        <div class="ai-top"><div class="ai-icon-wrap">⚡</div><div class="ai-title">claude_mcp_server</div></div>
-        <p class="ai-desc">AI-driven operational workflows via Claude MCP Server — enhancing developer productivity and reducing manual toil across the entire DevOps lifecycle.</p>
-      </div>
-      <div class="ai-card fade-up">
-        <div class="ai-top"><div class="ai-icon-wrap">🚀</div><div class="ai-title">zero_hosting_deploys</div></div>
-        <p class="ai-desc">GitHub Pages for documentation, demos, and developer portfolios — eliminating infrastructure overhead entirely while maintaining full developer experience.</p>
-      </div>
-      <div class="ai-card fade-up">
-        <div class="ai-top"><div class="ai-icon-wrap">🔁</div><div class="ai-title">genai_pipeline_automation</div></div>
-        <p class="ai-desc">AI-assisted workflows embedding intelligence into CI/CD pipelines, monitoring systems, and incident response stages for faster, smarter delivery cycles.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <div class="sec-label">selected_projects</div>
-    <h2 class="sec-title">flagship_<span>deployments</span></h2>
-    <div class="proj-grid">
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">☸️</div><div class="proj-title">Production-Grade EKS/AKS/GKE Cluster Deployment</div><div class="proj-desc">Multi-cloud Kubernetes on AWS, Azure &amp; GCP using Terraform with HA, auto-scaling, and secure networking across all three providers.</div><div class="ptags"><span class="ptag">eks</span><span class="ptag">aks</span><span class="ptag">gke</span><span class="ptag">terraform</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🗄️</div><div class="proj-title">Automated DB Migration to Amazon RDS</div><div class="proj-desc">Migrated EC2-hosted MySQL to Amazon RDS using AWS DMS with minimal downtime, high availability setup, and full data integrity validation.</div><div class="ptags"><span class="ptag">aws-dms</span><span class="ptag">rds</span><span class="ptag">mysql</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🐍</div><div class="proj-title">Scalable Python App on AWS EC2</div><div class="proj-desc">Cloud deployment of a full-stack Python application on AWS EC2 with comprehensive disaster recovery strategy and auto-scaling.</div><div class="ptags"><span class="ptag">python</span><span class="ptag">ec2</span><span class="ptag">dr</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">☕</div><div class="proj-title">Java Spring Boot on Azure — HA &amp; DR</div><div class="proj-desc">Cloud-native deployment of a full-stack Java Spring Boot app on Azure with high availability, disaster recovery, and enterprise security.</div><div class="ptags"><span class="ptag">java</span><span class="ptag">spring-boot</span><span class="ptag">aks</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🟢</div><div class="proj-title">Full-Stack Node.js on GCP</div><div class="proj-desc">Cloud-native GCP deployment of a full-stack Node.js application with complete HA, scalability, networking, and security layers.</div><div class="ptags"><span class="ptag">node.js</span><span class="ptag">gke</span><span class="ptag">cloud-armor</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">⚡</div><div class="proj-title">Serverless Full-Stack on AWS</div><div class="proj-desc">Fully executed serverless deployment using Lambda, API Gateway, and DynamoDB — zero server management, infinite scale.</div><div class="ptags"><span class="ptag">lambda</span><span class="ptag">api-gateway</span><span class="ptag">dynamodb</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🔄</div><div class="proj-title">Multi-Cloud IaC Automation</div><div class="proj-desc">End-to-end Terraform automation for AWS, Azure, and GCP with complete networking, security, and deployment layers in a unified codebase.</div><div class="ptags"><span class="ptag">terraform</span><span class="ptag">aws</span><span class="ptag">azure</span><span class="ptag">gcp</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🔀</div><div class="proj-title">GitOps Microservices Platform</div><div class="proj-desc">Full-stack Python, Java &amp; Node.js microservices on AWS using CI/CD, GitOps, Helm, and centralized monitoring with Prometheus, Grafana &amp; EFK Stack.</div><div class="ptags"><span class="ptag">gitops</span><span class="ptag">helm</span><span class="ptag">efk</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🏗️</div><div class="proj-title">Multi-Tier Node.js on 20+ AWS Services</div><div class="proj-desc">Production-grade multi-tier Node.js deployment leveraging 20+ AWS services covering HA, scalability, networking, security, and monitoring.</div><div class="ptags"><span class="ptag">aws</span><span class="ptag">node.js</span><span class="ptag">ha</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">☕</div><div class="proj-title">Java Maven App on Apache Tomcat</div><div class="proj-desc">End-to-end automation of a Java Maven application deployment on Apache Tomcat using CI/CD practices.</div><div class="ptags"><span class="ptag">java</span><span class="ptag">maven</span><span class="ptag">tomcat</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🧩</div><div class="proj-title">Multi-Tier Multi-Cloud Infrastructure Automation</div><div class="proj-desc">End-to-end automation of multi-tier AWS, Azure, and GCP cloud infrastructure using Terraform with complete networking, security, and deployment layers.</div><div class="ptags"><span class="ptag">terraform</span><span class="ptag">multi-cloud</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🦊</div><div class="proj-title">GitLab CI/CD Pipeline for Java on GKE</div><div class="proj-desc">End-to-end CI/CD pipeline for Java applications using Azure DevOps, Docker, and Kubernetes on GKE.</div><div class="ptags"><span class="ptag">gitlab-ci</span><span class="ptag">java</span><span class="ptag">gke</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🔷</div><div class="proj-title">Azure DevOps CI/CD Pipeline for Java on AKS</div><div class="proj-desc">End-to-end CI/CD pipeline for Java applications using Azure DevOps, Docker, and Kubernetes on AKS.</div><div class="ptags"><span class="ptag">azure-devops</span><span class="ptag">java</span><span class="ptag">aks</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🟩</div><div class="proj-title">Cloud-Native Jenkins Pipeline for Node.js</div><div class="proj-desc">End-to-end cloud-native CI/CD pipeline for Node.js microservices using Jenkins and Kubernetes.</div><div class="ptags"><span class="ptag">jenkins</span><span class="ptag">node.js</span><span class="ptag">k8s</span></div></div>
-      <div class="proj-card fade-up"><div class="proj-icon-wrap">🦊</div><div class="proj-title">GitLab CI/CD DevOps Automation for Node.js (EKS)</div><div class="proj-desc">End-to-end DevOps automation for Node.js microservices with GitLab CI/CD and Kubernetes on EKS.</div><div class="ptags"><span class="ptag">gitlab-ci</span><span class="ptag">node.js</span><span class="ptag">eks</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- CERT + EDU -->
-<section class="alt-bg">
-  <div class="container">
-    <div class="sec-label">credentials</div>
-    <h2 class="sec-title">certification_&amp;_<span>education</span></h2>
-    <div class="cert-edu-grid">
-      <div class="cert-card fade-up">
-        <div class="cert-badge">☁️</div>
+  <section class="block" aria-labelledby="fit-h">
+    <div class="wrap">
+      <h2 id="fit-h">What I bring to an architect role</h2>
+      <p class="lede">The parts of the job I already do day to day, not just the tools I know.</p>
+      <div class="fit">
         <div>
-          <div class="cert-title">AWS Certified Solutions Architect</div>
-          <div class="cert-sub">Associate — SAA-C03</div>
-          <div class="cert-id">issued: 2026-05-12 &nbsp;|&nbsp; valid_until: 2029-05-12</div>
-          <div class="cert-badge-tag">✓ active &amp; valid</div>
+          <h3>Requirements into designs</h3>
+          <p>I write HLD/LLD documents and Architecture Decision Records, and weigh reliability, security, performance and cost using the AWS Well-Architected Framework.</p>
+        </div>
+        <div>
+          <h3>Cost as a design input</h3>
+          <p>I run build-vs-buy evaluations, cost estimates and TCO analyses with business leaders, and drive rightsizing, Savings Plans, lifecycle policies and serverless adoption.</p>
+        </div>
+        <div>
+          <h3>Designs that ship</h3>
+          <p>I stay hands-on in Terraform, Kubernetes and CI/CD, so the architectures I draw are ones a team can build, deploy and operate.</p>
         </div>
       </div>
-      <div class="edu-card fade-up">
-        <div class="edu-title">B.Tech — Electronics &amp; Communication Engineering</div>
-        <div class="edu-uni">Dr. A.P.J. Abdul Kalam Technical University (AKTU)</div>
-        <div class="edu-meta">Lucknow, Uttar Pradesh &nbsp;·&nbsp; Graduated 2014</div>
-        <div class="edu-score">72% &nbsp;/&nbsp; 7.6 CGPA</div>
-      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- CONTACT -->
-<section id="contact">
-  <div class="container">
-    <div class="sec-label">get_in_touch</div>
-    <h2 class="sec-title">contact_<span>ashish</span></h2>
-    <div class="contact-grid">
-      <div class="contact-card fade-up">
-        <div class="contact-icon">📧</div>
-        <div><div class="contact-lbl">email</div><div class="contact-val">ashish.mnnit777@gmail.com</div></div>
-      </div>
-      <div class="contact-card fade-up">
-        <div class="contact-icon">📱</div>
-        <div><div class="contact-lbl">phone</div><div class="contact-val">+91-9450321712</div></div>
-      </div>
-      <div class="contact-card fade-up">
-        <div class="contact-icon">📍</div>
-        <div><div class="contact-lbl">location</div><div class="contact-val">Gurugram, Haryana, India</div></div>
-      </div>
-      <div class="contact-card fade-up">
-        <div class="contact-icon">💼</div>
-        <div><div class="contact-lbl">linkedin</div><div class="contact-val">linkedin.com/in/ashish12041993</div></div>
+  <section class="block" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <h2 id="exp-h">Experience</h2>
+      <p class="lede">From Windows administration to owning cloud architecture for a customs-clearance SaaS platform.</p>
+      <ol class="timeline" reversed>
+        <li class="job current">
+          <div class="job-head">
+            <h3>Lead Infrastructure</h3>
+            <span class="when">Oct 2021 – present</span>
+          </div>
+          <p class="org">KlearNow India Private Limited, Gurugram · logistics &amp; customs-clearance SaaS</p>
+          <ul>
+            <li>Own end-to-end cloud architecture for the logistics platform; lead 4 DevOps engineers and set design standards, reviews and roadmaps.</li>
+            <li>Designed a multi-region AWS architecture with active-passive DR (<span class="num">RPO ≤ 15 min, RTO ≤ 1 hour</span>).</li>
+            <li>Led FinOps work across serverless, S3 lifecycle policies and rightsizing, cutting cloud costs by <span class="num">35%</span>.</li>
+            <li>Designed the Amazon EKS platform for 15+ applications: deployment frequency up <span class="num">60%</span>, rollback under <span class="num">5 minutes</span>.</li>
+            <li>Tuned Kubernetes with HPA/VPA and right-sizing for <span class="num">99.95%</span> availability and <span class="num">30%</span> lower node costs.</li>
+            <li>Built centralized observability (Datadog, Prometheus, Grafana) across 50+ EC2 instances, reducing MTTD by <span class="num">45%</span>.</li>
+          </ul>
+          <details class="more">
+            <summary>Show 6 more achievements</summary>
+            <ul>
+              <li>Architected VPC, network segmentation, load balancing and traffic routing for 10+ microservices with zero-downtime deployments.</li>
+              <li>Defined the security architecture: HTTPS/TLS, ACM, ALB/NLB, IAM least-privilege and PCI-DSS/SOC2-aligned controls.</li>
+              <li>Authored HLD/LLD documents and ADRs for new services, evaluating cost, performance and reliability trade-offs.</li>
+              <li>Standardized infrastructure with 20+ reusable Terraform modules, taking provisioning from days to under 2 hours.</li>
+              <li>Embedded SonarQube and Trivy quality and security gates into 20+ Jenkins pipelines, halving release cycles.</li>
+              <li>Work with engineering, product and business stakeholders to turn requirements into designs, estimates and delivery plans.</li>
+            </ul>
+          </details>
+        </li>
+        <li class="job">
+          <div class="job-head">
+            <h3>AWS Cloud Engineer</h3>
+            <span class="when">May 2017 – Aug 2021</span>
+          </div>
+          <p class="org">Sysnet Global Technology, Gurugram</p>
+          <ul>
+            <li>Designed and managed AWS and Azure infrastructure for 5+ client projects, turning client requirements into deployable solutions.</li>
+            <li>Built 15+ reusable Terraform modules, reducing provisioning errors by <span class="num">80%</span>.</li>
+            <li>Replatformed 12+ legacy applications onto Docker, shrinking images by <span class="num">60%</span> and deployment time by <span class="num">40%</span>.</li>
+            <li>Automated CI/CD with Jenkins and GitHub Actions across 10+ projects, moving releases from monthly to weekly.</li>
+          </ul>
+          <details class="more">
+            <summary>Show 4 more achievements</summary>
+            <ul>
+              <li>Deployed Kubernetes on Minikube, EKS and AKS, and wrote Helm charts for 8+ microservices.</li>
+              <li>Set up Prometheus/Grafana monitoring with 30+ custom alerts, improving SLA compliance to 99.5%.</li>
+              <li>Automated configuration and patching across 100+ servers with Ansible, cutting patch-cycle time by 55%.</li>
+              <li>Established Gitflow governance for a 15-member engineering team.</li>
+            </ul>
+          </details>
+        </li>
+        <li class="job">
+          <div class="job-head">
+            <h3>Associate Engineer</h3>
+            <span class="when">Aug 2015 – Apr 2017</span>
+          </div>
+          <p class="org">HCL Technologies, Patna</p>
+          <ul>
+            <li>Administered Windows Server environments for 200+ users within a 4-hour SLA.</li>
+            <li>Ran Active Directory migrations across Server 2008/2012 R2/2016 for 200+ accounts with zero data loss.</li>
+            <li>Managed 10+ TB of DAS/NAS/SAN storage, reducing consumption by about 20%.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">Architecture work</h2>
+      <p class="lede">Selected designs, written the way I’d present them in a design review.</p>
+      <div class="cases">
+        <article class="card case wide">
+          <span class="tag">Production · KlearNow</span>
+          <h3>Multi-region resilience for a customs-clearance platform</h3>
+          <dl>
+            <dt>Problem</dt><dd>A logistics platform where downtime delays shipments, with PCI-DSS/SOC2 expectations from customers.</dd>
+            <dt>Design</dt><dd>Active-passive across AWS regions, segmented VPCs, ALB/NLB routing, IAM least-privilege and continuous data replication to a warm standby.</dd>
+            <dt>Outcome</dt><dd>RPO ≤ 15 minutes, RTO ≤ 1 hour, zero-downtime deployments for 10+ microservices.</dd>
+          </dl>
+          <div class="diagram-wrap">
+            <svg viewBox="0 0 860 250" role="img" aria-labelledby="dg-t dg-d">
+              <title id="dg-t">Active-passive multi-region architecture</title>
+              <desc id="dg-d">Users reach Route 53, which sends traffic to the primary region running an ALB, EKS services and Aurora. Data replicates to a standby region that can take over within an hour.</desc>
+              <rect class="d-box" x="10" y="98" width="120" height="54" rx="8"/>
+              <text class="d-text" x="70" y="122" text-anchor="middle">Users</text>
+              <text class="d-sub" x="70" y="140" text-anchor="middle">TLS via ACM</text>
+              <rect class="d-box" x="170" y="98" width="120" height="54" rx="8"/>
+              <text class="d-text" x="230" y="122" text-anchor="middle">Route 53</text>
+              <text class="d-sub" x="230" y="140" text-anchor="middle">health checks</text>
+              <path class="d-line" d="M130 125 H170"/>
+              <rect class="d-region" x="330" y="10" width="510" height="100" rx="10"/>
+              <text class="d-text" x="346" y="32">Primary region · active</text>
+              <rect class="d-box" x="346" y="44" width="130" height="50" rx="6"/>
+              <text class="d-text" x="411" y="74" text-anchor="middle">ALB + WAF</text>
+              <rect class="d-box" x="510" y="44" width="150" height="50" rx="6"/>
+              <text class="d-text" x="585" y="74" text-anchor="middle">EKS services</text>
+              <rect class="d-box" x="694" y="44" width="130" height="50" rx="6"/>
+              <text class="d-text" x="759" y="74" text-anchor="middle">Aurora / RDS</text>
+              <path class="d-line" d="M476 69 H510 M660 69 H694"/>
+              <rect class="d-standby" x="330" y="140" width="510" height="100" rx="10"/>
+              <text class="d-text" x="346" y="162">Standby region · passive</text>
+              <rect class="d-box" x="346" y="174" width="130" height="50" rx="6"/>
+              <text class="d-text" x="411" y="204" text-anchor="middle">ALB + WAF</text>
+              <rect class="d-box" x="510" y="174" width="150" height="50" rx="6"/>
+              <text class="d-text" x="585" y="204" text-anchor="middle">EKS (scaled down)</text>
+              <rect class="d-box" x="694" y="174" width="130" height="50" rx="6"/>
+              <text class="d-text" x="759" y="204" text-anchor="middle">Replica</text>
+              <path class="d-line" d="M290 125 H310 V69 H346"/>
+              <path class="d-line" d="M310 125 V199 H346" stroke-dasharray="4 4"/>
+              <path class="d-repl" d="M759 94 V174"/>
+              <text class="d-amber" x="750" y="129" text-anchor="end">RPO ≤ 15 min, RTO ≤ 1 hr</text>
+            </svg>
+          </div>
+        </article>
+
+        <article class="card case">
+          <span class="tag">Production · KlearNow</span>
+          <h3>FinOps on a $70K/month AWS estate</h3>
+          <dl>
+            <dt>Problem</dt><dd>Cloud spend growing faster than the workloads behind it.</dd>
+            <dt>Design</dt><dd>Rightsizing, Savings Plans/RIs, S3 lifecycle policies, autoscaling and moving suitable workloads to serverless.</dd>
+            <dt>Outcome</dt><dd>35% lower cloud costs and 30% lower Kubernetes node costs.</dd>
+          </dl>
+        </article>
+
+        <article class="card case">
+          <span class="tag">Production · KlearNow</span>
+          <h3>EKS platform for 15+ applications</h3>
+          <dl>
+            <dt>Problem</dt><dd>Slow, risky releases across many services.</dd>
+            <dt>Design</dt><dd>Shared EKS platform with Helm, HPA/VPA, Terraform modules and SonarQube/Trivy gates in CI/CD.</dd>
+            <dt>Outcome</dt><dd>60% more frequent deployments, rollback under 5 minutes, 99.95% availability.</dd>
+          </dl>
+        </article>
+
+        <article class="card case">
+          <span class="tag">Migration</span>
+          <h3>Self-managed MySQL to Multi-AZ Amazon RDS</h3>
+          <dl>
+            <dt>Problem</dt><dd>MySQL on EC2 carried patching, backup and failover overhead.</dd>
+            <dt>Design</dt><dd>AWS DMS continuous replication into Multi-AZ RDS, then a controlled cutover.</dd>
+            <dt>Outcome</dt><dd>Managed, highly available database with minimal downtime at cutover.</dd>
+          </dl>
+        </article>
+
+        <article class="card case">
+          <span class="tag">Multi-cloud</span>
+          <h3>One Terraform pattern for EKS, AKS and GKE</h3>
+          <dl>
+            <dt>Problem</dt><dd>Each cloud built differently, so knowledge didn’t transfer.</dd>
+            <dt>Design</dt><dd>Consistent Terraform modules for networking, security and compute layers across AWS, Azure and GCP.</dd>
+            <dt>Outcome</dt><dd>Production-grade clusters provisioned the same way on all three clouds.</dd>
+          </dl>
+        </article>
       </div>
     </div>
-    <div class="open-to fade-up">
-      <span class="ot-lbl">open_to:</span>
-      <span class="ot-tag">Forward Deployed Engineer (FDE)</span>
-      <span class="ot-tag">Cloud Ops Tech Lead</span>
-      <span class="ot-tag">Lead DevOps Engineer</span>
-      <span class="ot-tag">Senior DevSecOps Engineer</span>
-      <span class="ot-tag">AI DevOps Engineer</span>
-      <span class="ot-tag">LLMOps Engineer</span>
-      <span class="ot-tag">Cloud Engineering Lead</span>
-      <span class="ot-tag">Platform Engineering Lead</span>
-      <span class="ot-tag">Platform Security Lead Engineer</span>
+  </section>
+
+  <section class="block" aria-labelledby="ai-h">
+    <div class="wrap">
+      <h2 id="ai-h">AI in operations</h2>
+      <p class="lede">Where I’ve applied generative AI to infrastructure work.</p>
+      <div class="ai">
+        <div>
+          <h3>RAG pipeline on AWS</h3>
+          <p>S3, Lambda and OpenSearch for document parsing, chunking, embeddings, vector storage and semantic search, with LLM-generated answers.</p>
+        </div>
+        <div>
+          <h3>K8sGPT on Amazon EKS</h3>
+          <p>AI-assisted cluster diagnostics and root-cause analysis for faster resolution.</p>
+        </div>
+        <div>
+          <h3>Claude and MCP servers</h3>
+          <p>Automated operational workflows to improve developer productivity.</p>
+        </div>
+        <div>
+          <h3>AI-assisted DevOps</h3>
+          <p>AI automation built into CI/CD, observability and incident response.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section class="block" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <h2 id="skills-h">Skills</h2>
+      <p class="lede">Grouped the way a job description usually asks for them.</p>
+      <div class="skills">
+        <div>
+          <div class="skill-row"><h3>Architecture</h3><p>Solution design, HLD/LLD, ADRs, Well-Architected, multi-region HA, DR (RPO/RTO), event-driven design, 7 Rs migration</p></div>
+          <div class="skill-row"><h3>Cloud</h3><p>AWS, Microsoft Azure, Google Cloud Platform</p></div>
+          <div class="skill-row"><h3>Networking</h3><p>VPC, Transit Gateway, PrivateLink, Route 53, ALB/NLB, CloudFront, VPN</p></div>
+          <div class="skill-row"><h3>Security</h3><p>IAM, Organizations/SCPs, KMS, WAF, GuardDuty, Security Hub, ACM, PCI-DSS/SOC2 controls</p></div>
+          <div class="skill-row"><h3>Governance &amp; FinOps</h3><p>Control Tower, AWS Config, landing zones, Cost Explorer, Savings Plans, Budgets, TCO</p></div>
+          <div class="skill-row"><h3>Data</h3><p>RDS/Aurora, DynamoDB, ElastiCache, S3, SQS, SNS, EventBridge, DMS</p></div>
+        </div>
+        <div>
+          <div class="skill-row"><h3>Containers</h3><p>Kubernetes, EKS, AKS, GKE, OpenShift, Docker, Helm, Karpenter, HPA, VPA, KEDA</p></div>
+          <div class="skill-row"><h3>Infrastructure as code</h3><p>Terraform, OpenTofu, CloudFormation, Ansible</p></div>
+          <div class="skill-row"><h3>CI/CD</h3><p>Jenkins, GitHub Actions, GitLab CI, Azure DevOps, GitOps</p></div>
+          <div class="skill-row"><h3>DevSecOps</h3><p>SonarQube, Trivy, secrets management, policy-as-code</p></div>
+          <div class="skill-row"><h3>Observability</h3><p>Datadog, Prometheus, Grafana, Splunk, EFK, SLA/SLO management</p></div>
+          <div class="skill-row"><h3>Scripting</h3><p>Python, Bash, PowerShell, TypeScript, Groovy</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="cred-h">
+    <div class="wrap">
+      <h2 id="cred-h">Certification and education</h2>
+      <div class="creds" style="margin-top:28px">
+        <div class="card cred">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.8-1.5 7.2 5-2.6 5 2.6-1.5-7.2"/><path d="m9.5 9 1.7 1.7L14.5 7.4"/></svg>
+          <div>
+            <h3>AWS Certified Solutions Architect – Associate</h3>
+            <p>SAA-C03 · Active · Issued May 2026, valid until May 2029</p>
+          </div>
+        </div>
+        <div class="card cred">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>
+          <div>
+            <h3>B.Tech, Electronics and Communication Engineering</h3>
+            <p>Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow · 2014</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact-grid">
+      <div>
+        <h2 id="contact-h">Hiring for a cloud or solution architect?</h2>
+        <p>I’m open to senior architect roles in Gurugram, Delhi NCR or remote. My notice period is 60 days. Email is the fastest way to reach me, and I reply within a day.</p>
+        <p style="margin-top:20px"><a class="btn btn-solid" style="--on-teal:#0F1A2B;background:#4FC3CD;border-color:#4FC3CD" href="Ashish_Vishwakarma_Cloud_Solution_Architect.pdf" download>Download CV (PDF)</a></p>
+      </div>
+      <ul>
+        <li><a href="mailto:ashish.mnnit777@gmail.com?subject=Solution%20Architect%20opportunity">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          ashish.mnnit777@gmail.com</a></li>
+        <li><a href="tel:+919450321712">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+          +91 94503 21712</a></li>
+        <li><a href="https://linkedin.com/in/ashish12041993" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.5Z"/></svg>
+          linkedin.com/in/ashish12041993</a></li>
+        <li><a href="https://github.com/ashishmulticloud-dev" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          github.com/ashishmulticloud-dev</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
 
 <footer>
-  <span class="fp">$</span> <strong>Ashish Vishwakarma</strong> &nbsp;·&nbsp; Lead Infrastructure &amp; Forward Deployed Engineer &nbsp;·&nbsp; AWS SAA-C03 Certified &nbsp;·&nbsp; Gurugram, India
+  <div class="wrap">© <span id="yr">2026</span> Ashish Vishwakarma</div>
 </footer>
 
 <script>
-window.addEventListener('scroll',()=>{
-  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>20);
-  const secs=['about','experience','skills','aidevops','projects','contact'];
-  let cur='about';
-  secs.forEach(id=>{
-    const el=document.getElementById(id);
-    if(el&&window.scrollY>=el.offsetTop-120)cur=id;
-  });
-  document.querySelectorAll('.nav-links a').forEach(a=>{
-    a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
-  });
-});
-
-function toggleMenu(){ document.getElementById('mobileMenu').classList.toggle('open'); }
-function closeMenu(){ document.getElementById('mobileMenu').classList.remove('open'); }
-
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); });
-},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
-document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
-
-const barObserver=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{
-    if(e.isIntersecting){
-      e.target.querySelectorAll('.sbar-fill').forEach(bar=>{
-        bar.style.width=bar.style.getPropertyValue('--w')||getComputedStyle(bar).getPropertyValue('--w');
-      });
-    }
-  });
-},{threshold:0.3});
-document.querySelectorAll('.prof-grid').forEach(el=>barObserver.observe(el));
+  try { document.getElementById('yr').textContent = new Date().getFullYear(); } catch (e) {}
 </script>
 </body>
 </html>
